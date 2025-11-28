@@ -1,0 +1,717 @@
+{
+  "timestamp": "2025-11-27T04:48:53.333Z",
+  "services": {
+    "voiceBridge": {
+      "status": "initialized",
+      "initialized": true,
+      "dependencies": [
+        "cartesiaClient",
+        "ollamaService"
+      ],
+      "errors": []
+    },
+    "ollama": {
+      "status": "initialized",
+      "initialized": true,
+      "dependencies": [],
+      "errors": []
+    },
+    "wakeWord": {
+      "status": "not_initialized",
+      "initialized": false,
+      "dependencies": [
+        "porcupine"
+      ],
+      "errors": [
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218663335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218665337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218667339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218669339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218671339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218673337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218675336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218677335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218679335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218681335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218683334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218685343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218687337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218689334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218691343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218693335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218695345,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218697341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218699344,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218701340,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218703345,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218705341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218707342,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218709338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218711335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218713339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218715338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218717341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218719336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218721341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218723341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218725337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218727339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218729340,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218731337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218733338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218735336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218737336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218739336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218741336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218743335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218745336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218747335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218749334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218751335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218753335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218755334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218757336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218759346,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218761341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218763346,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218765335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218767336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218769345,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218771344,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218773337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218775345,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218777343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218779343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218781343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218783344,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218785335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218787335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218789341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218791338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218793340,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218795339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218797336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218799339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218801338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218803337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218805336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218807336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218809336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218811335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218813338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218815334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218817347,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218819342,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218821334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218823345,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218825347,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218827345,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218829346,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218831335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218833346,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218835337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218837336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218839338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218841337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218843337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218845340,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218847342,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218849343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218851342,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218853340,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218855341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218857339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218859342,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218861339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218863339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218865338,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218867346,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218869337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218871337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218873341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218875336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218877335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218879335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218881335,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218883347,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218885334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218887334,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218889346,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218891343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218893340,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218895347,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218897346,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218899342,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218901344,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218903339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218905337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218907342,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218909341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218911341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218913344,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218915343,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218917341,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218919339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218921337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218923340,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218925337,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218927339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218929336,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        },
+        {
+          "message": "Porcupine service not initialized",
+          "timestamp": 1764218931339,
+          "fix": "Install Porcupine: npm install @picovoice/porcupine-node and set PICOVOICE_ACCESS_KEY in .env"
+        }
+      ]
+    },
+    "cartesia": {
+      "status": "dependency_tracked",
+      "initialized": false,
+      "dependencies": [],
+      "errors": []
+    }
+  },
+  "executionTime": 274053,
+  "summary": {
+    "totalServices": 4,
+    "initialized": 2,
+    "notInitialized": 2,
+    "totalErrors": 135
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "timestamp": "2025-11-24T00:45:09.029Z",
+  "tests": [
+    {
+      "name": "File Existence",
+      "status": "PASSED",
+      "startTime": 25.7907,
+      "fileSize": 909518,
+      "endTime": 25.9919,
+      "duration": 0.20120000000000005
+    },
+    {
+      "name": "WAV Format",
+      "status": "PASSED",
+      "startTime": 26.1618,
+      "format": {
+        "codec": "pcm_s16le",
+        "sampleRate": "48000",
+        "channels": 1,
+        "bitDepth": 16,
+        "duration": "9.473688"
+      },
+      "endTime": 148.4729,
+      "duration": 122.31110000000001
+    },
+    {
+      "name": "Audio Content",
+      "status": "PASSED",
+      "startTime": 148.6362,
+      "audioStats": {
+        "dataSize": 909474,
+        "nonZeroSamples": 4904,
+        "totalSamples": 9095,
+        "silenceRatio": 0.46080263881253436
+      },
+      "endTime": 149.1834,
+      "duration": 0.5472000000000037
+    },
+    {
+      "name": "Windows Playback",
+      "status": "PASSED",
+      "startTime": 149.314,
+      "endTime": 1775.0768,
+      "duration": 1625.7628
+    },
+    {
+      "name": "FFPlay Playback",
+      "status": "PASSED",
+      "startTime": 1775.3552,
+      "endTime": 10254.1317,
+      "duration": 8478.7765
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "playbackMethods": [
+    {
+      "method": "windows",
+      "success": true
+    },
+    {
+      "method": "ffplay",
+      "success": true
+    }
+  ]
+}

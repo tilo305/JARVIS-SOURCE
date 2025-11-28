@@ -1,0 +1,23 @@
+# Git Attributes Configuration
+# Protects critical files from accidental modification
+
+# Protect src/main.js - require explicit approval for changes
+# This file is the Electron entry point and must not be accidentally cleared
+src/main.js linguist-language=JavaScript
+src/main.js -diff
+src/main.js merge=ours
+
+# Note: The above merge=ours strategy prevents automatic merges that could corrupt main.js
+# If you need to modify main.js, you must:
+# 1. Make changes explicitly
+# 2. Test thoroughly
+# 3. Commit with a clear message explaining the change
+# 4. Consider creating a backup first: npm run restore-main (creates backup)
+
+# Protect package.json from accidental modification
+package.json linguist-language=JSON
+
+# Protect critical configuration files
+.env.example linguist-language=Text
+*.config.js linguist-language=JavaScript
+

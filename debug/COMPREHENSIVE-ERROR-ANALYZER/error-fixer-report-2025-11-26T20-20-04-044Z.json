@@ -1,0 +1,155 @@
+{
+  "timestamp": "2025-11-26T20:20:04.034Z",
+  "errors": [
+    {
+      "type": "runtime_error",
+      "name": "ollamaAPI availability",
+      "message": "ollamaAPI not available",
+      "timestamp": 1764188400045,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Voice Bridge Service",
+      "message": "Voice Bridge Service not initialized",
+      "timestamp": 1764188400045,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Ollama Service",
+      "message": "Ollama Service not initialized",
+      "timestamp": 1764188400045,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764188400052,
+      "verified": false
+    }
+  ],
+  "warnings": [],
+  "fixes": [
+    {
+      "errorType": "runtime_error",
+      "errors": [
+        {
+          "type": "runtime_error",
+          "name": "ollamaAPI availability",
+          "message": "ollamaAPI not available",
+          "timestamp": 1764188400045,
+          "verified": false
+        }
+      ],
+      "fixInfo": {
+        "description": "Runtime API error",
+        "steps": [
+          "Check API availability in preload script",
+          "Verify IPC handlers are registered",
+          "Check for missing method implementations",
+          "Verify event listener support",
+          "Ensure APIs are initialized before use"
+        ],
+        "source": "@gHiDrA eNgInEeRiNg.md - Runtime Error Patterns",
+        "autoFixable": false,
+        "settingsUpdates": [
+          {
+            "key": "debug.runtimeErrors.monitor",
+            "value": true
+          },
+          {
+            "key": "debug.runtimeErrors.autoFix",
+            "value": true
+          }
+        ],
+        "configUpdates": []
+      },
+      "status": "researched",
+      "applied": false,
+      "verified": false
+    },
+    {
+      "errorType": "service_error",
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Voice Bridge Service",
+          "message": "Voice Bridge Service not initialized",
+          "timestamp": 1764188400045,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Ollama Service",
+          "message": "Ollama Service not initialized",
+          "timestamp": 1764188400045,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764188400052,
+          "verified": false
+        }
+      ],
+      "fixInfo": {
+        "description": "Service initialization error",
+        "steps": [
+          "Check service dependencies are available",
+          "Verify service configuration in .env",
+          "Check service logs for specific error messages",
+          "Verify service is installed and running",
+          "Check service initialization order"
+        ],
+        "source": "@gHiDrA eNgInEeRiNg.md - Service Initialization Patterns",
+        "autoFixable": false,
+        "settingsUpdates": [
+          {
+            "key": "debug.serviceInitialization.monitorErrors",
+            "value": true
+          },
+          {
+            "key": "debug.serviceInitialization.autoRetry",
+            "value": true
+          }
+        ],
+        "configUpdates": [
+          {
+            "type": "service",
+            "config": {
+              "autoRetry": true,
+              "retryDelay": 1000,
+              "maxRetries": 3
+            }
+          }
+        ]
+      },
+      "status": "researched",
+      "applied": false,
+      "verified": false
+    }
+  ],
+  "debuggersCreated": [
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "saveResult": {
+        "success": true,
+        "path": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\debug\\SERVICE-ERROR\\service-error-live-debugger.js"
+      }
+    }
+  ],
+  "fixesApplied": [],
+  "verificationResults": {
+    "verified": 0,
+    "failed": 0,
+    "total": 0
+  },
+  "executionTime": 12040
+}

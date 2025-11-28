@@ -1,0 +1,35 @@
+{
+  "name": "electron-app",
+  "version": "1.0.0",
+  "description": "Electron Desktop Application",
+  "main": "src/main.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "prestart": "node scripts/validate-main.js",
+    "preelectron": "node scripts/validate-main.js",
+    "validate-main": "node scripts/validate-main.js",
+    "validate-files": "node scripts/validate-file-locations.js",
+    "validate-files:fix": "node scripts/validate-file-locations.js --fix",
+    "validate-files:changed": "node scripts/validate-file-locations.js --check-changed",
+    "restore-main": "node scripts/restore-main.js",
+    "electron": "electron src/main.js",
+    "start": "npm run electron",
+    "dev": "cross-env NODE_ENV=development npm run electron",
+    "test:main": "node tests/main-smoke-test.js",
+    "verify:ollama": "node scripts/verify-ollama-windows-x64.js",
+    "verify:ollama:integration": "node scripts/verify-ollama-integration.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "electron-log": "^5.2.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^38.0.1"
+  }
+}

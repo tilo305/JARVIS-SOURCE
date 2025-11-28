@@ -1,0 +1,129 @@
+{
+  "timestamp": "2025-11-25T16:10:30.356Z",
+  "tests": [
+    {
+      "name": "AGC Configuration",
+      "status": "FAILED",
+      "checks": [
+        {
+          "file": "audio-manager.js",
+          "status": "ERROR",
+          "message": "File not found"
+        },
+        {
+          "file": "renderer.js",
+          "matchIndex": 1,
+          "status": "WARN",
+          "message": "autoGainControl value unclear - should be explicitly false"
+        },
+        {
+          "file": "renderer.js",
+          "matchIndex": 2,
+          "status": "WARN",
+          "message": "autoGainControl value unclear - should be explicitly false"
+        }
+      ]
+    },
+    {
+      "name": "Buffer Transfer Safety",
+      "status": "FAILED",
+      "checks": [
+        {
+          "file": "audio-manager.js",
+          "status": "ERROR",
+          "message": "File not found"
+        },
+        {
+          "file": "renderer.js",
+          "function": "playTTSAudio",
+          "status": "SUCCESS",
+          "message": "Safe buffer transfer pattern detected"
+        }
+      ]
+    },
+    {
+      "name": "Sample Rate Consistency",
+      "status": "WARNING",
+      "checks": [
+        {
+          "status": "WARN",
+          "message": "Multiple sample rates detected: 48000, 16000 Hz",
+          "rates": [
+            48000,
+            16000
+          ],
+          "locations": [
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 16000,
+              "context": "SampleRate: 16000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 16000,
+              "context": "SampleRate: 16000"
+            }
+          ],
+          "recommendation": "Standardize on one sample rate (recommended: 48000 Hz)"
+        }
+      ]
+    },
+    {
+      "name": "Clipping Detection",
+      "status": "FAILED",
+      "checks": [
+        {
+          "status": "ERROR",
+          "message": "audio-playback-processor.js not found"
+        }
+      ]
+    },
+    {
+      "name": "Code Fixes",
+      "status": "PASSED",
+      "fixes": [
+        {
+          "file": "renderer.js",
+          "fix": "Safe Buffer Transfer",
+          "status": "APPLIED",
+          "line": 551
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "fixes": [],
+  "recommendations": [
+    {
+      "issue": "Multiple sample rates detected: 48000, 16000 Hz",
+      "recommendation": "Standardize on one sample rate (recommended: 48000 Hz)"
+    }
+  ],
+  "codeChecks": []
+}

@@ -1,0 +1,1174 @@
+{
+  "timestamp": "2025-11-23T23:03:31.941Z",
+  "filesScanned": 95,
+  "totalIssues": 95,
+  "bySeverity": {
+    "MEDIUM": 53,
+    "LOW": 34,
+    "HIGH": 7,
+    "CRITICAL": 1
+  },
+  "byType": {
+    "MISSING_ERROR_HANDLER": 46,
+    "CONSOLE_ERROR": 34,
+    "UNHANDLED_PROMISE": 7,
+    "MAIN_BLOCKING_INIT": 1,
+    "MAIN_NO_ERROR_HANDLERS": 1,
+    "MISSING_CSP_SETUP": 1,
+    "MISSING_PORCUPINE_IPC": 1,
+    "MISSING_IPC_HANDLER": 4
+  },
+  "issues": [
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "audio-manager.js",
+      "lines": [
+        40,
+        143,
+        210
+      ],
+      "count": 3
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "audio-manager.js",
+      "lines": [
+        134,
+        163,
+        193,
+        201,
+        280
+      ],
+      "count": 5
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "audio-usage-example.js",
+      "lines": [
+        44,
+        69,
+        136
+      ],
+      "count": 3
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\COMPREHENSIVE-ERROR-SCANNER\\comprehensive-error-scanner.js",
+      "lines": [
+        67,
+        194
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\COMPREHENSIVE-ERROR-SCANNER\\comprehensive-error-scanner.js",
+      "lines": [
+        316
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\CSP-LIVE-DEBUGGER\\csp-live-debugger.js",
+      "lines": [
+        56,
+        109
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\CSP-LIVE-DEBUGGER\\csp-live-debugger.js",
+      "lines": [
+        268
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\ELECTRON-HANG-DEBUGGER\\electron-hang-debugger.js",
+      "lines": [
+        67,
+        153,
+        194,
+        232,
+        259
+      ],
+      "count": 5
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\ELECTRON-HANG-DEBUGGER\\electron-hang-debugger.js",
+      "lines": [
+        410
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\auto-fix-dependencies.js",
+      "lines": [
+        76,
+        106,
+        143
+      ],
+      "count": 3
+    },
+    {
+      "type": "UNHANDLED_PROMISE",
+      "severity": "MEDIUM",
+      "description": "Promise without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\auto-fix-dependencies.js",
+      "lines": [
+        170,
+        180
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\auto-fix-dependencies.js",
+      "lines": [
+        85,
+        132,
+        159,
+        174,
+        184
+      ],
+      "count": 5
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\electron-log-fallback.js",
+      "lines": [
+        109
+      ],
+      "count": 1
+    },
+    {
+      "type": "UNHANDLED_PROMISE",
+      "severity": "MEDIUM",
+      "description": "Promise without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\electron-log-fallback.js",
+      "lines": [
+        169
+      ],
+      "count": 1
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\electron-log-fallback.js",
+      "lines": [
+        62,
+        67,
+        72,
+        124,
+        130
+      ],
+      "count": 5
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\electron-log-integration-test.js",
+      "lines": [
+        42,
+        65,
+        99,
+        123,
+        146
+      ],
+      "count": 6
+    },
+    {
+      "type": "UNHANDLED_PROMISE",
+      "severity": "MEDIUM",
+      "description": "Promise without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\electron-log-integration-test.js",
+      "lines": [
+        200
+      ],
+      "count": 1
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\electron-log-integration-test.js",
+      "lines": [
+        204,
+        206
+      ],
+      "count": 2
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\live-module-test.js",
+      "lines": [
+        62,
+        220
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\live-module-test.js",
+      "lines": [
+        232,
+        234
+      ],
+      "count": 2
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\module-dependency-debugger.js",
+      "lines": [
+        87,
+        107,
+        143,
+        311,
+        326
+      ],
+      "count": 7
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\module-dependency-debugger.js",
+      "lines": [
+        475,
+        477
+      ],
+      "count": 2
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\MODULE-DEPENDENCY-DEBUGGER\\verify-fix.js",
+      "lines": [
+        48
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\PRELOAD-ESM-DEBUGGER\\preload-esm-debugger.js",
+      "lines": [
+        55,
+        120
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\PRELOAD-ESM-DEBUGGER\\preload-esm-debugger.js",
+      "lines": [
+        237
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\SUPABASE-DEBUG\\live-supabase-test.js",
+      "lines": [
+        35,
+        67,
+        116,
+        166,
+        214
+      ],
+      "count": 5
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\SUPABASE-DEBUG\\live-supabase-test.js",
+      "lines": [
+        55,
+        103,
+        104,
+        153,
+        154
+      ],
+      "count": 9
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "debug\\supabase-debugger.js",
+      "lines": [
+        68,
+        89,
+        129,
+        161,
+        176
+      ],
+      "count": 10
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "debug\\supabase-debugger.js",
+      "lines": [
+        79,
+        119,
+        151,
+        166,
+        192
+      ],
+      "count": 11
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "ipc\\ipc-utils.js",
+      "lines": [
+        69
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "ipc\\mcp-ipc-handlers.js",
+      "lines": [
+        22,
+        47,
+        72,
+        96,
+        120
+      ],
+      "count": 9
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "ipc\\mcp-ipc-handlers.js",
+      "lines": [
+        29,
+        54,
+        79,
+        103,
+        127
+      ],
+      "count": 9
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "ipc\\ollama-ipc-handlers.js",
+      "lines": [
+        27
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "ipc\\supabase-ipc-handlers.js",
+      "lines": [
+        27,
+        48,
+        68,
+        88,
+        109
+      ],
+      "count": 15
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "ipc\\supabase-ipc-handlers.js",
+      "lines": [
+        35,
+        55,
+        75,
+        96,
+        117
+      ],
+      "count": 16
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "main.js",
+      "lines": [
+        43
+      ],
+      "count": 1
+    },
+    {
+      "type": "UNHANDLED_PROMISE",
+      "severity": "MEDIUM",
+      "description": "Promise without catch handler",
+      "file": "main.js",
+      "lines": [
+        115
+      ],
+      "count": 1
+    },
+    {
+      "type": "MAIN_BLOCKING_INIT",
+      "severity": "HIGH",
+      "description": "Main file issue: blocking init",
+      "file": "main.js",
+      "fix": "Move initializeServices() to ready-to-show event (non-blocking)"
+    },
+    {
+      "type": "MAIN_NO_ERROR_HANDLERS",
+      "severity": "HIGH",
+      "description": "Main file issue: no error handlers",
+      "file": "main.js",
+      "fix": "Add setupErrorHandlers() function"
+    },
+    {
+      "type": "MISSING_CSP_SETUP",
+      "severity": "HIGH",
+      "description": "No CSP setup function found in main.js",
+      "file": "main.js",
+      "fix": "Add setupCSP() function with session.webRequest.onHeadersReceived"
+    },
+    {
+      "type": "MISSING_PORCUPINE_IPC",
+      "severity": "CRITICAL",
+      "description": "Porcupine IPC handlers not registered",
+      "file": "main.js",
+      "fix": "Add porcupineModule.setupPorcupineIPCHandlers(null, null) in setupIPCHandlers()"
+    },
+    {
+      "type": "MISSING_IPC_HANDLER",
+      "severity": "HIGH",
+      "description": "IPC handler invocation - verify handler exists",
+      "file": "preload.cjs",
+      "lines": [
+        5,
+        6,
+        14,
+        15,
+        28
+      ],
+      "count": 16
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "preload.cjs",
+      "lines": [
+        27,
+        89,
+        103,
+        114,
+        125
+      ],
+      "count": 8
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "preload.cjs",
+      "lines": [
+        31,
+        42,
+        64,
+        96,
+        107
+      ],
+      "count": 11
+    },
+    {
+      "type": "MISSING_IPC_HANDLER",
+      "severity": "HIGH",
+      "description": "IPC handler invocation - verify handler exists",
+      "file": "preload.js",
+      "lines": [
+        8,
+        9,
+        14,
+        15,
+        16
+      ],
+      "count": 29
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "public\\debuggers\\audio-debugger-console.js",
+      "lines": [
+        343,
+        378
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "public\\debuggers\\audio-debugger-console.js",
+      "lines": [
+        216,
+        219,
+        222,
+        291,
+        294
+      ],
+      "count": 11
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "public\\debuggers\\audioworklet-debugger.js",
+      "lines": [
+        137,
+        251,
+        380
+      ],
+      "count": 3
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "public\\debuggers\\cartesia-console-debugger.js",
+      "lines": [
+        125,
+        153,
+        198,
+        222,
+        250
+      ],
+      "count": 8
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "public\\debuggers\\cartesia-console-debugger.js",
+      "lines": [
+        25,
+        121,
+        142,
+        149,
+        187
+      ],
+      "count": 27
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "public\\debuggers\\ollama-console-debugger.js",
+      "lines": [
+        92,
+        156,
+        182,
+        208,
+        240
+      ],
+      "count": 9
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "public\\debuggers\\ollama-console-debugger.js",
+      "lines": [
+        87,
+        139,
+        152,
+        162,
+        165
+      ],
+      "count": 31
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "public\\debuggers\\vad-console-debugger.js",
+      "lines": [
+        65,
+        70,
+        93,
+        168,
+        184
+      ],
+      "count": 9
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "public\\debuggers\\wake-word-console-debugger.js",
+      "lines": [
+        71,
+        314,
+        327,
+        340
+      ],
+      "count": 4
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "public\\debuggers\\wake-word-console-debugger.js",
+      "lines": [
+        66,
+        93,
+        132,
+        134,
+        177
+      ],
+      "count": 16
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "public\\debuggers\\websocket-debugger-console.js",
+      "lines": [
+        73,
+        244
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "scripts\\verify-env-complete.js",
+      "lines": [
+        26,
+        36
+      ],
+      "count": 2
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\ai\\agentic-framework.js",
+      "lines": [
+        116
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\ai\\agentic-ollama-service.js",
+      "lines": [
+        160,
+        229,
+        275,
+        297,
+        330
+      ],
+      "count": 13
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\ai\\agents\\AgenticFramework.js",
+      "lines": [
+        119
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\ai\\ollama-embedding-service.js",
+      "lines": [
+        44,
+        93
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "services\\ai\\ollama-embedding-service.js",
+      "lines": [
+        64,
+        155,
+        174
+      ],
+      "count": 3
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\ai\\ollama-server-manager.js",
+      "lines": [
+        47,
+        87,
+        165,
+        207
+      ],
+      "count": 4
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\ai\\voice-bridge-service.js",
+      "lines": [
+        333,
+        356,
+        383,
+        671
+      ],
+      "count": 4
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\cartesia\\bidirectional-client.js",
+      "lines": [
+        138,
+        158,
+        215,
+        239,
+        259
+      ],
+      "count": 5
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\cartesia\\stt-websocket.js",
+      "lines": [
+        64,
+        105
+      ],
+      "count": 2
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\cartesia\\tts-websocket.js",
+      "lines": [
+        49,
+        88,
+        165
+      ],
+      "count": 3
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "services\\cartesia\\tts-websocket.js",
+      "lines": [
+        227
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\hardware\\porcupine-wake-word-service.js",
+      "lines": [
+        32,
+        88
+      ],
+      "count": 2
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "services\\hardware\\porcupine-wake-word-service.js",
+      "lines": [
+        49
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\mcp\\mcp-client-service.js",
+      "lines": [
+        37,
+        51,
+        113,
+        173
+      ],
+      "count": 4
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\memory\\conversation-memory-service.js",
+      "lines": [
+        52,
+        86,
+        112,
+        141,
+        185
+      ],
+      "count": 10
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "services\\memory\\conversation-memory-service.js",
+      "lines": [
+        73,
+        100,
+        124,
+        156,
+        171
+      ],
+      "count": 13
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\memory\\integrated-memory-service.js",
+      "lines": [
+        52,
+        83,
+        110,
+        145,
+        232
+      ],
+      "count": 9
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "services\\memory\\integrated-memory-service.js",
+      "lines": [
+        57,
+        61,
+        65,
+        70,
+        97
+      ],
+      "count": 13
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "services\\memory\\supabase-client.js",
+      "lines": [
+        63,
+        125,
+        167,
+        211,
+        268
+      ],
+      "count": 6
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "services\\memory\\supabase-client.js",
+      "lines": [
+        75,
+        87,
+        151,
+        196,
+        253
+      ],
+      "count": 7
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "src\\ipc\\porcupine-ipc-handlers.js",
+      "lines": [
+        70,
+        94
+      ],
+      "count": 2
+    },
+    {
+      "type": "UNHANDLED_PROMISE",
+      "severity": "MEDIUM",
+      "description": "Promise without catch handler",
+      "file": "src\\main-minimal.js",
+      "lines": [
+        40
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "src\\main.js",
+      "lines": [
+        120,
+        133,
+        142,
+        150,
+        161
+      ],
+      "count": 6
+    },
+    {
+      "type": "UNHANDLED_PROMISE",
+      "severity": "MEDIUM",
+      "description": "Promise without catch handler",
+      "file": "src\\main.js",
+      "lines": [
+        335
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_IPC_HANDLER",
+      "severity": "HIGH",
+      "description": "IPC handler invocation - verify handler exists",
+      "file": "src\\preload.cjs",
+      "lines": [
+        17,
+        18,
+        26,
+        27,
+        37
+      ],
+      "count": 35
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "src\\preload.cjs",
+      "lines": [
+        72,
+        134,
+        148,
+        159,
+        170
+      ],
+      "count": 8
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "src\\preload.cjs",
+      "lines": [
+        76,
+        87,
+        109,
+        141,
+        152
+      ],
+      "count": 11
+    },
+    {
+      "type": "MISSING_IPC_HANDLER",
+      "severity": "HIGH",
+      "description": "IPC handler invocation - verify handler exists",
+      "file": "src\\preload.js",
+      "lines": [
+        17,
+        18,
+        26,
+        27,
+        37
+      ],
+      "count": 35
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "src\\preload.js",
+      "lines": [
+        72,
+        134,
+        148,
+        159,
+        170
+      ],
+      "count": 8
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "src\\preload.js",
+      "lines": [
+        76,
+        87,
+        109,
+        141,
+        152
+      ],
+      "count": 11
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "src\\services\\hardware\\porcupineWakeWord.js",
+      "lines": [
+        91,
+        148
+      ],
+      "count": 2
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "tests\\ipc-integration.test.js",
+      "lines": [
+        75
+      ],
+      "count": 1
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "tests\\supabase-integration-test.js",
+      "lines": [
+        83,
+        112,
+        142,
+        171,
+        207
+      ],
+      "count": 8
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "tests\\supabase-integration-test.js",
+      "lines": [
+        20,
+        21,
+        98,
+        128,
+        157
+      ],
+      "count": 11
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "utils\\custom-errors.js",
+      "lines": [
+        125,
+        130
+      ],
+      "count": 2
+    },
+    {
+      "type": "MISSING_ERROR_HANDLER",
+      "severity": "MEDIUM",
+      "description": "Try block without catch handler",
+      "file": "utils\\logger.js",
+      "lines": [
+        102
+      ],
+      "count": 1
+    },
+    {
+      "type": "CONSOLE_ERROR",
+      "severity": "LOW",
+      "description": "Console.error/warn usage (should use logger)",
+      "file": "utils\\logger.js",
+      "lines": [
+        51,
+        56,
+        61,
+        122,
+        129
+      ],
+      "count": 5
+    },
+    {
+      "type": "UNHANDLED_PROMISE",
+      "severity": "MEDIUM",
+      "description": "Promise without catch handler",
+      "file": "utils\\performance-optimizations.js",
+      "lines": [
+        112
+      ],
+      "count": 1
+    }
+  ]
+}

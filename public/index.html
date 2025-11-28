@@ -1,0 +1,134 @@
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob:; connect-src 'self' ws://localhost:* wss://api.cartesia.ai https://api.cartesia.ai http://localhost:11434; media-src 'self' blob: data:; font-src 'self' data: https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Voice AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <video id="iron-man-background" autoplay loop muted playsinline style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+  ">
+    <source src="Ironman_web_optimized.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="container">
+    <header>
+      <div class="status-bar">
+        <span id="status" class="status-indicator">Initializing...</span>
+      </div>
+    </header>
+
+    <main class="conversation">
+      <div id="messages" class="messages">
+        <!-- Messages will appear here -->
+      </div>
+    </main>
+
+    <footer class="controls">
+      <button id="mic-button" class="mic-button" disabled>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+          <line x1="12" y1="19" x2="12" y2="23"></line>
+          <line x1="8" y1="23" x2="16" y2="23"></line>
+        </svg>
+        <span>Start Voice</span>
+      </button>
+
+      <div class="text-input-container">
+        <input type="text" id="text-input" placeholder="Type a message..." />
+        <button id="send-button">Send</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- CORE DEBUGGERS - Always loaded for essential functionality -->
+  <!-- =================================================================== -->
+  <script src="debuggers/console-error-live-debugger.js"></script>
+  <script src="debuggers/wake-word-console-debugger.js"></script>
+  <script src="debuggers/response-accuracy-console-debugger.js"></script>
+  <script src="debuggers/audio-debugger-console.js"></script>
+  <script src="debuggers/websocket-debugger-console.js"></script>
+  <script src="debuggers/csp-debugger-console.js"></script>
+  <script src="debuggers/vad-console-debugger.js"></script>
+  
+  <!-- =================================================================== -->
+  <!-- SERVICE-SPECIFIC DEBUGGERS -->
+  <!-- =================================================================== -->
+  <script src="debuggers/ipc-handler-live-debugger.js"></script>
+  <script src="debuggers/tts-error-comprehensive-live-debugger.js"></script>
+  <script src="debuggers/ollama-console-debugger.js"></script>
+  <script src="debuggers/cartesia-console-debugger.js"></script>
+  <script src="debuggers/cartesia-disconnect-debugger.js"></script>
+  
+  <!-- =================================================================== -->
+  <!-- SPECIALIZED DEBUGGERS -->
+  <!-- =================================================================== -->
+  <script src="debuggers/ui-loading-live-debugger.js"></script>
+  <script src="debuggers/microphone-audioworklet-connection-verifier.js"></script>
+  
+  <!-- =================================================================== -->
+  <!-- MASTER/COORDINATOR DEBUGGERS -->
+  <!-- =================================================================== -->
+  <script src="debuggers/jarvis-master-debugger.js"></script>
+  
+  <!-- =================================================================== -->
+  <!-- VERIFICATION TOOLS -->
+  <!-- =================================================================== -->
+  <script src="../debug/DEBUGGER-VERIFIER-100-PERCENT/debugger-verifier-live.js"></script>
+  
+  <!-- =================================================================== -->
+  <!-- REMOVED REDUNDANT DEBUGGERS - Load on-demand if needed -->
+  <!-- =================================================================== -->
+  <!-- 
+  REMOVED - Redundant with wake-word-console-debugger.js:
+  <script src="debuggers/wake-word-live-debugger.js"></script>
+  
+  REMOVED - Redundant with vad-console-debugger.js:
+  <script src="debuggers/vad-live-debugger.js"></script>
+  
+  REMOVED - Redundant with jarvis-master-debugger.js:
+  <script src="debuggers/zen-systematic-debugger.js"></script>
+  
+  REMOVED - Redundant with console-error-live-debugger.js:
+  <script src="debuggers/service-error-live-debugger.js"></script>
+  
+  REMOVED - Redundant with tts-error-comprehensive-live-debugger.js:
+  <script src="debuggers/cartesia-tts-audio-console-error-debugger.js"></script>
+  
+  REMOVED - Specific issue debuggers (load on-demand):
+  <script src="debuggers/scratchy-audio-live-debugger.js"></script>
+  <script src="debuggers/no-audio-output-live-debugger.js"></script>
+  
+  REMOVED - Heavy/comprehensive tools (load on-demand):
+  <script src="debuggers/enhanced-comprehensive-analyzer.js"></script>
+  <script src="debuggers/audio-processing-comprehensive-live-debugger.js"></script>
+  <script src="debuggers/audioworklet-support-live-debugger.js"></script>
+  
+  REMOVED - Verification tools (run on-demand):
+  <script src="debuggers/audio-pipeline-verifier.js"></script>
+  <script src="debuggers/system-health-verifier.js"></script>
+  
+  To load any removed debugger on-demand, use:
+  const script = document.createElement('script');
+  script.src = 'debuggers/[debugger-name].js';
+  document.head.appendChild(script);
+  -->
+
+  <!-- Main renderer script -->
+  <script src="renderer.js"></script>
+</body>
+</html>

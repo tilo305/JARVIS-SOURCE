@@ -1,0 +1,173 @@
+{
+  "timestamp": "2025-11-25T22:11:21.690Z",
+  "tests": [
+    {
+      "name": "AGC Configuration",
+      "status": "PASSED",
+      "checks": [
+        {
+          "file": "utils/audio-manager.js",
+          "matchIndex": 1,
+          "status": "SUCCESS",
+          "message": "autoGainControl is correctly set to false"
+        },
+        {
+          "file": "utils/audio-manager.js",
+          "matchIndex": 2,
+          "status": "SUCCESS",
+          "message": "autoGainControl is correctly set to false"
+        },
+        {
+          "file": "public/renderer.js",
+          "matchIndex": 1,
+          "status": "SUCCESS",
+          "message": "autoGainControl is correctly set to false"
+        },
+        {
+          "file": "public/renderer.js",
+          "matchIndex": 2,
+          "status": "SUCCESS",
+          "message": "autoGainControl is correctly set to false"
+        }
+      ]
+    },
+    {
+      "name": "Buffer Transfer Safety",
+      "status": "PASSED",
+      "checks": [
+        {
+          "file": "utils/audio-manager.js",
+          "function": "sendAudioChunkToPlayback",
+          "status": "SUCCESS",
+          "message": "Safe buffer transfer pattern detected"
+        },
+        {
+          "file": "public/renderer.js",
+          "function": "playTTSAudio",
+          "status": "SUCCESS",
+          "message": "Safe buffer transfer pattern detected"
+        }
+      ]
+    },
+    {
+      "name": "Sample Rate Consistency",
+      "status": "PASSED",
+      "checks": [
+        {
+          "status": "SUCCESS",
+          "message": "Intentional sample rate architecture: 48kHz capture → 16kHz processing (API compatible)",
+          "rates": [
+            48000,
+            16000
+          ],
+          "locations": [
+            {
+              "file": "audio-manager.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "audio-manager.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "audio-manager.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "audio-manager.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "audio-manager.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "audio-manager.js",
+              "rate": 16000,
+              "context": "SampleRate: 16000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 48000,
+              "context": "sampleRate: 48000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 16000,
+              "context": "sampleRate: 16000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 16000,
+              "context": "sampleRate: 16000"
+            },
+            {
+              "file": "renderer.js",
+              "rate": 16000,
+              "context": "SampleRate: 16000"
+            }
+          ],
+          "note": "48kHz capture provides high quality, 16kHz processing for API compatibility (Cartesia STT, Porcupine)"
+        }
+      ]
+    },
+    {
+      "name": "Clipping Detection",
+      "status": "PASSED",
+      "checks": [
+        {
+          "status": "SUCCESS",
+          "message": "Scrambling/clipping detection code found"
+        },
+        {
+          "status": "SUCCESS",
+          "message": "Sample validation code found"
+        }
+      ]
+    },
+    {
+      "name": "Code Fixes",
+      "status": "PASSED",
+      "fixes": [
+        {
+          "file": "audio-manager.js",
+          "fix": "AGC Disabled",
+          "status": "APPLIED",
+          "line": 48
+        },
+        {
+          "file": "audio-manager.js",
+          "fix": "Safe Buffer Transfer",
+          "status": "APPLIED",
+          "line": 383
+        },
+        {
+          "file": "renderer.js",
+          "fix": "Safe Buffer Transfer",
+          "status": "APPLIED",
+          "line": 512
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "fixes": [],
+  "recommendations": [],
+  "codeChecks": []
+}

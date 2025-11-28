@@ -1,0 +1,375 @@
+{
+  "errors": [
+    {
+      "type": "window_error",
+      "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+      "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+      "lineno": 89,
+      "colno": 16,
+      "error": {},
+      "timestamp": 1764218663330,
+      "source": "window.error",
+      "verified": false
+    },
+    {
+      "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+      "timestamp": 1764218663330,
+      "fixed": false,
+      "fix": {
+        "description": "Missing method runInitialDiagnostics on this",
+        "autoFix": false,
+        "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+        "verified": false
+      },
+      "type": "missing_method",
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764218664348,
+      "verified": false
+    },
+    {
+      "type": "window_error",
+      "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+      "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+      "lineno": 89,
+      "colno": 16,
+      "error": {},
+      "timestamp": 1764218663330,
+      "source": "window.error",
+      "verified": false
+    },
+    {
+      "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+      "timestamp": 1764218663330,
+      "fixed": false,
+      "fix": {
+        "description": "Missing method runInitialDiagnostics on this",
+        "autoFix": false,
+        "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+        "verified": false
+      },
+      "type": "missing_method",
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764218665337,
+      "verified": false
+    },
+    {
+      "type": "window_error",
+      "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+      "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+      "lineno": 89,
+      "colno": 16,
+      "error": {},
+      "timestamp": 1764218663330,
+      "source": "window.error",
+      "verified": false
+    },
+    {
+      "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+      "timestamp": 1764218663330,
+      "fixed": false,
+      "fix": {
+        "description": "Missing method runInitialDiagnostics on this",
+        "autoFix": false,
+        "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+        "verified": false
+      },
+      "type": "missing_method",
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764218667321,
+      "verified": false
+    }
+  ],
+  "warnings": [],
+  "fixes": [],
+  "debuggersCreated": [
+    {
+      "name": "window-error-live-debugger",
+      "type": "window_error",
+      "path": "debug/WINDOW-ERROR/window-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "window_error",
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+          "lineno": 89,
+          "colno": 16,
+          "error": {},
+          "timestamp": 1764218663330,
+          "source": "window.error",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "missing-method-live-debugger",
+      "type": "missing_method",
+      "path": "debug/MISSING-METHOD/missing-method-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "timestamp": 1764218663330,
+          "fixed": false,
+          "fix": {
+            "description": "Missing method runInitialDiagnostics on this",
+            "autoFix": false,
+            "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+            "verified": false
+          },
+          "type": "missing_method",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764218664348,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "window-error-live-debugger",
+      "type": "window_error",
+      "path": "debug/WINDOW-ERROR/window-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "window_error",
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+          "lineno": 89,
+          "colno": 16,
+          "error": {},
+          "timestamp": 1764218663330,
+          "source": "window.error",
+          "verified": false
+        },
+        {
+          "type": "window_error",
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+          "lineno": 89,
+          "colno": 16,
+          "error": {},
+          "timestamp": 1764218663330,
+          "source": "window.error",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "missing-method-live-debugger",
+      "type": "missing_method",
+      "path": "debug/MISSING-METHOD/missing-method-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "timestamp": 1764218663330,
+          "fixed": false,
+          "fix": {
+            "description": "Missing method runInitialDiagnostics on this",
+            "autoFix": false,
+            "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+            "verified": false
+          },
+          "type": "missing_method",
+          "verified": false
+        },
+        {
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "timestamp": 1764218663330,
+          "fixed": false,
+          "fix": {
+            "description": "Missing method runInitialDiagnostics on this",
+            "autoFix": false,
+            "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+            "verified": false
+          },
+          "type": "missing_method",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764218664348,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764218665337,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "window-error-live-debugger",
+      "type": "window_error",
+      "path": "debug/WINDOW-ERROR/window-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "window_error",
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+          "lineno": 89,
+          "colno": 16,
+          "error": {},
+          "timestamp": 1764218663330,
+          "source": "window.error",
+          "verified": false
+        },
+        {
+          "type": "window_error",
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+          "lineno": 89,
+          "colno": 16,
+          "error": {},
+          "timestamp": 1764218663330,
+          "source": "window.error",
+          "verified": false
+        },
+        {
+          "type": "window_error",
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "filename": "file:///C:/Users/lazar/Downloads/Everything%20AI/Github/JARVIS-SOURCE/public/debuggers/service-initialization-live-debugger-enhanced.js",
+          "lineno": 89,
+          "colno": 16,
+          "error": {},
+          "timestamp": 1764218663330,
+          "source": "window.error",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "missing-method-live-debugger",
+      "type": "missing_method",
+      "path": "debug/MISSING-METHOD/missing-method-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "timestamp": 1764218663330,
+          "fixed": false,
+          "fix": {
+            "description": "Missing method runInitialDiagnostics on this",
+            "autoFix": false,
+            "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+            "verified": false
+          },
+          "type": "missing_method",
+          "verified": false
+        },
+        {
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "timestamp": 1764218663330,
+          "fixed": false,
+          "fix": {
+            "description": "Missing method runInitialDiagnostics on this",
+            "autoFix": false,
+            "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+            "verified": false
+          },
+          "type": "missing_method",
+          "verified": false
+        },
+        {
+          "message": "Uncaught TypeError: this.runInitialDiagnostics is not a function",
+          "timestamp": 1764218663330,
+          "fixed": false,
+          "fix": {
+            "description": "Missing method runInitialDiagnostics on this",
+            "autoFix": false,
+            "fix": "Add runInitialDiagnostics method to this in preload.cjs",
+            "verified": false
+          },
+          "type": "missing_method",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764218664348,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764218665337,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764218667321,
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "verificationResults": {
+    "verified": 0,
+    "failed": 9,
+    "total": 9
+  },
+  "executionTime": 8060,
+  "timestamp": "2025-11-27T04:44:27.347Z"
+}

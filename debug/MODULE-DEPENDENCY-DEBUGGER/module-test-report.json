@@ -1,0 +1,184 @@
+{
+  "timestamp": "2025-11-23T19:05:09.669Z",
+  "total": 10,
+  "passed": 9,
+  "failed": 1,
+  "results": [
+    {
+      "name": "electron-log",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^5.4.3",
+        "loadTime": "23ms",
+        "hasDefault": true,
+        "exports": [
+          "default"
+        ]
+      }
+    },
+    {
+      "name": "electron",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^28.0.0",
+        "loadTime": "3ms",
+        "hasDefault": true,
+        "exports": [
+          "default"
+        ]
+      }
+    },
+    {
+      "name": "ollama",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^0.5.0",
+        "loadTime": "8ms",
+        "hasDefault": true,
+        "exports": [
+          "Ollama",
+          "default"
+        ]
+      }
+    },
+    {
+      "name": "@supabase/supabase-js",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^2.39.0",
+        "loadTime": "62ms",
+        "hasDefault": true,
+        "exports": [
+          "AuthAdminApi",
+          "AuthApiError",
+          "AuthClient",
+          "AuthError",
+          "AuthImplicitGrantRedirectError",
+          "AuthInvalidCredentialsError",
+          "AuthInvalidJwtError",
+          "AuthInvalidTokenResponseError",
+          "AuthPKCEGrantCodeExchangeError",
+          "AuthRetryableFetchError"
+        ]
+      }
+    },
+    {
+      "name": "@picovoice/porcupine-node",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^3.0.2",
+        "loadTime": "6ms",
+        "hasDefault": true,
+        "exports": [
+          "BuiltinKeyword",
+          "Porcupine",
+          "PorcupineErrors",
+          "__esModule",
+          "checkWaveFile",
+          "default",
+          "getBuiltinKeywordPath",
+          "getInt16Frames"
+        ]
+      }
+    },
+    {
+      "name": "@nut-tree-fork/nut-js",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^4.2.0",
+        "loadTime": "267ms",
+        "hasDefault": true,
+        "exports": [
+          "AssertClass",
+          "Button",
+          "ClipboardClass",
+          "ColorMode",
+          "ConsoleLogLevel",
+          "FileType",
+          "Image",
+          "Key",
+          "KeyboardClass",
+          "MatchRequest"
+        ]
+      }
+    },
+    {
+      "name": "ws",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^8.16.0",
+        "loadTime": "15ms",
+        "hasDefault": true,
+        "exports": [
+          "Receiver",
+          "Sender",
+          "WebSocket",
+          "WebSocketServer",
+          "createWebSocketStream",
+          "default"
+        ]
+      }
+    },
+    {
+      "name": "@jest/globals",
+      "passed": false,
+      "error": {
+        "message": "Do not import `@jest/globals` outside of the Jest test environment"
+      },
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^29.7.0"
+      }
+    },
+    {
+      "name": "dotenv",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^16.3.1",
+        "loadTime": "2ms",
+        "hasDefault": true,
+        "exports": [
+          "_configVault",
+          "_parseVault",
+          "config",
+          "configDotenv",
+          "decrypt",
+          "default",
+          "parse",
+          "populate"
+        ]
+      }
+    },
+    {
+      "name": "jest",
+      "passed": true,
+      "error": null,
+      "details": {
+        "inPackageJson": true,
+        "expectedVersion": "^29.7.0",
+        "loadTime": "3ms",
+        "hasDefault": true,
+        "exports": [
+          "__esModule",
+          "default"
+        ]
+      }
+    }
+  ]
+}

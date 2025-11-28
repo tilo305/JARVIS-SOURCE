@@ -1,0 +1,442 @@
+/**
+ * Wake Word Live Debugger
+ * Comprehensive real-time debugging tool for wake word detection issues
+ * 
+ * This tool diagnoses and fixes wake word detection problems:
+ * - Service initialization issues
+ * - Audio pipeline problems
+ * - IPC communication failures
+ * - Configuration errors
+ * - Package installation issues
+ * 
+ * Usage: Run in Electron DevTools console
+ */
+
+(function() {
+  'use strict';
+
+  console.log('%c🎤 WAKE WORD LIVE DEBUGGER', 'color: #00ffff; font-size: 16px; font-weight: bold; background: #001122; padding: 10px;');
+  console.log('%cComprehensive wake word detection diagnostics and fixes', 'color: #8892b0; font-size: 12px;');
+
+  const wakeWordLiveDebugger = {
+    diagnostics: {
+      serviceInitialized: false,
+      audioPipelineActive: false,
+      ipcHandlersRegistered: false,
+      packageInstalled: false,
+      apiKeyConfigured: false,
+      audioContextCreated: false,
+      eventListenersActive: false,
+      errors: [],
+      warnings: []
+    },
+
+    /**
+     * Run comprehensive diagnostics
+     */
+    async runDiagnostics() {
+      console.log('%c🔍 Running Comprehensive Wake Word Diagnostics...', 'color: #00ffff; font-size: 14px; font-weight: bold;');
+      console.log('='.repeat(60));
+
+      this.diagnostics.errors = [];
+      this.diagnostics.warnings = [];
+
+      // 1. Check API availability
+      await this.checkAPIAvailability();
+
+      // 2. Check service status
+      await this.checkServiceStatus();
+
+      // 3. Check audio pipeline
+      await this.checkAudioPipeline();
+
+      // 4. Check IPC handlers
+      await this.checkIPCHandlers();
+
+      // 5. Check configuration
+      await this.checkConfiguration();
+
+      // 6. Check event listeners
+      await this.checkEventListeners();
+
+      // 7. Generate report
+      this.generateReport();
+    },
+
+    /**
+     * Check if wake word API is available
+     */
+    async checkAPIAvailability() {
+      console.log('\n%c1. Checking API Availability...', 'color: #00ff88; font-weight: bold;');
+
+      if (!window.wakeWordAPI) {
+        this.diagnostics.errors.push('wakeWordAPI not available in window object');
+        console.error('❌ window.wakeWordAPI not found');
+        console.log('   Fix: Check preload script exposes wakeWordAPI');
+        return false;
+      }
+
+      if (typeof window.wakeWordAPI.sendAudioToWakeWord !== 'function') {
+        this.diagnostics.errors.push('sendAudioToWakeWord function not available');
+        console.error('❌ window.wakeWordAPI.sendAudioToWakeWord() not found');
+        return false;
+      }
+
+      if (typeof window.wakeWordAPI.checkWakeWordStatus !== 'function') {
+        this.diagnostics.warnings.push('checkWakeWordStatus function not available');
+        console.warn('⚠️ window.wakeWordAPI.checkWakeWordStatus() not found');
+      }
+
+      console.log('✅ API available');
+      return true;
+    },
+
+    /**
+     * Check service status
+     */
+    async checkServiceStatus() {
+      console.log('\n%c2. Checking Service Status...', 'color: #00ff88; font-weight: bold;');
+
+      if (!window.wakeWordAPI) {
+        console.warn('⚠️ Skipping - API not available');
+        return;
+      }
+
+      try {
+        if (window.wakeWordAPI.checkWakeWordStatus) {
+          const status = await window.wakeWordAPI.checkWakeWordStatus();
+          console.log('Status:', status);
+
+          if (status?.success) {
+            if (status.isInitialized) {
+              this.diagnostics.serviceInitialized = true;
+              console.log('✅ Service initialized');
+              console.log(`   Keyword: ${status.keyword || 'N/A'}`);
+              console.log(`   Sensitivity: ${status.sensitivity || 'N/A'}`);
+              console.log(`   Sample Rate: ${status.sampleRate || 'N/A'} Hz`);
+              console.log(`   Frame Length: ${status.frameLength || 'N/A'} samples`);
+            } else {
+              this.diagnostics.errors.push('Service exists but not initialized');
+              console.error('❌ Service not initialized');
+              console.log('   Possible causes:');
+              console.log('   - PICOVOICE_ACCESS_KEY not set');
+              console.log('   - @picovoice/porcupine-node package not installed');
+              console.log('   - Invalid API key');
+            }
+          } else {
+            this.diagnostics.errors.push(`Service status check failed: ${status?.error || 'Unknown error'}`);
+            console.error('❌ Status check failed:', status?.error);
+          }
+        } else {
+          this.diagnostics.warnings.push('checkWakeWordStatus not available - cannot verify service status');
+          console.warn('⚠️ Cannot check service status - method not available');
+        }
+      } catch (error) {
+        this.diagnostics.errors.push(`Service status check error: ${error.message}`);
+        console.error('❌ Error checking service status:', error);
+      }
+    },
+
+    /**
+     * Check audio pipeline
+     */
+    async checkAudioPipeline() {
+      console.log('\n%c3. Checking Audio Pipeline...', 'color: #00ff88; font-weight: bold;');
+
+      // Check if wake word detection is active
+      const wakeWordActive = window.wakeWordDetectionActive || false;
+      this.diagnostics.audioPipelineActive = wakeWordActive;
+
+      if (wakeWordActive) {
+        console.log('✅ Wake word detection active');
+      } else {
+        this.diagnostics.warnings.push('Wake word detection not active');
+        console.warn('⚠️ Wake word detection not active');
+        console.log('   This is normal if service is not initialized yet');
+      }
+
+      // Check for audio context
+      const hasAudioContext = typeof window.wakeWordAudioContext !== 'undefined' && window.wakeWordAudioContext !== null;
+      this.diagnostics.audioContextCreated = hasAudioContext;
+
+      if (hasAudioContext) {
+        console.log('✅ AudioContext created');
+        if (window.wakeWordAudioContext) {
+          console.log(`   Sample Rate: ${window.wakeWordAudioContext.sampleRate} Hz`);
+          console.log(`   State: ${window.wakeWordAudioContext.state}`);
+        }
+      } else {
+        this.diagnostics.warnings.push('Wake word AudioContext not created');
+        console.warn('⚠️ Wake word AudioContext not created');
+        console.log('   This will be created when startContinuousWakeWordDetection() is called');
+      }
+
+      // Check for microphone stream
+      const hasMicStream = typeof window.wakeWordMicStream !== 'undefined' && window.wakeWordMicStream !== null;
+      if (hasMicStream) {
+        console.log('✅ Microphone stream active');
+        const tracks = window.wakeWordMicStream?.getTracks() || [];
+        tracks.forEach((track, index) => {
+          console.log(`   Track ${index + 1}: ${track.enabled ? '✅ Enabled' : '❌ Disabled'} - ${track.readyState}`);
+        });
+      } else {
+        this.diagnostics.warnings.push('Wake word microphone stream not active');
+        console.warn('⚠️ Wake word microphone stream not active');
+      }
+    },
+
+    /**
+     * Check IPC handlers
+     */
+    async checkIPCHandlers() {
+      console.log('\n%c4. Checking IPC Handlers...', 'color: #00ff88; font-weight: bold;');
+
+      if (!window.electron || !window.electron.ipcRenderer) {
+        this.diagnostics.warnings.push('Cannot check IPC handlers - electron API not available');
+        console.warn('⚠️ Cannot check IPC handlers - electron API not available in renderer');
+        return;
+      }
+
+      // Test IPC handler availability by trying to invoke status
+      try {
+        if (window.wakeWordAPI && window.wakeWordAPI.checkWakeWordStatus) {
+          await window.wakeWordAPI.checkWakeWordStatus();
+          this.diagnostics.ipcHandlersRegistered = true;
+          console.log('✅ IPC handlers registered and working');
+        } else {
+          this.diagnostics.warnings.push('Cannot test IPC handlers - checkWakeWordStatus not available');
+          console.warn('⚠️ Cannot test IPC handlers');
+        }
+      } catch (error) {
+        if (error.message && error.message.includes('No handler registered')) {
+          this.diagnostics.errors.push('IPC handlers not registered: ' + error.message);
+          console.error('❌ IPC handlers not registered');
+          console.log('   Fix: Ensure setupPorcupineIPCHandlers() is called in main process');
+        } else {
+          this.diagnostics.warnings.push(`IPC handler test error: ${error.message}`);
+          console.warn('⚠️ IPC handler test error:', error.message);
+        }
+      }
+    },
+
+    /**
+     * Check configuration
+     */
+    async checkConfiguration() {
+      console.log('\n%c5. Checking Configuration...', 'color: #00ff88; font-weight: bold;');
+
+      // Check environment variables (we can't directly access them, but we can infer from service status)
+      console.log('Environment variables (inferred from service status):');
+      
+      if (this.diagnostics.serviceInitialized) {
+        this.diagnostics.apiKeyConfigured = true;
+        console.log('✅ PICOVOICE_ACCESS_KEY: Configured (service initialized)');
+      } else {
+        this.diagnostics.apiKeyConfigured = false;
+        console.error('❌ PICOVOICE_ACCESS_KEY: Not configured or invalid');
+        console.log('   Fix: Set PICOVOICE_ACCESS_KEY in .env file');
+      }
+
+      // Check package installation (inferred from service status)
+      if (this.diagnostics.serviceInitialized) {
+        this.diagnostics.packageInstalled = true;
+        console.log('✅ @picovoice/porcupine-node: Installed');
+      } else {
+        this.diagnostics.packageInstalled = false;
+        console.error('❌ @picovoice/porcupine-node: Not installed or failed to load');
+        console.log('   Fix: Run: npm install @picovoice/porcupine-node');
+      }
+    },
+
+    /**
+     * Check event listeners
+     */
+    async checkEventListeners() {
+      console.log('\n%c6. Checking Event Listeners...', 'color: #00ff88; font-weight: bold;');
+
+      if (!window.wakeWordAPI) {
+        console.warn('⚠️ Skipping - API not available');
+        return;
+      }
+
+      // Check if event listeners are set up
+      // We can't directly inspect listeners, but we can check if events are being received
+      const testEvents = ['wake-word:initialized', 'wake-word:detected', 'wake-word:activated', 'wake-word:error'];
+      
+      let listenersFound = 0;
+      testEvents.forEach(eventName => {
+        // We can't directly check if listeners exist, but we can infer from behavior
+        console.log(`   ${eventName}: Check manually by monitoring events`);
+      });
+
+      this.diagnostics.eventListenersActive = true; // Assume active if API is available
+      console.log('✅ Event listeners should be active (check manually)');
+    },
+
+    /**
+     * Generate diagnostic report
+     */
+    generateReport() {
+      console.log('\n' + '='.repeat(60));
+      console.log('%c📊 DIAGNOSTIC REPORT', 'color: #00ffff; font-size: 14px; font-weight: bold;');
+      console.log('='.repeat(60));
+
+      const totalChecks = Object.keys(this.diagnostics).filter(key => 
+        typeof this.diagnostics[key] === 'boolean'
+      ).length;
+
+      const passedChecks = Object.values(this.diagnostics).filter(value => 
+        value === true
+      ).length;
+
+      console.log(`\nChecks Passed: ${passedChecks}/${totalChecks}`);
+
+      if (this.diagnostics.errors.length > 0) {
+        console.log('\n%c❌ ERRORS:', 'color: #ff6b6b; font-weight: bold;');
+        this.diagnostics.errors.forEach((error, index) => {
+          console.log(`  ${index + 1}. ${error}`);
+        });
+      }
+
+      if (this.diagnostics.warnings.length > 0) {
+        console.log('\n%c⚠️ WARNINGS:', 'color: #ffa500; font-weight: bold;');
+        this.diagnostics.warnings.forEach((warning, index) => {
+          console.log(`  ${index + 1}. ${warning}`);
+        });
+      }
+
+      // Generate fix recommendations
+      this.generateFixRecommendations();
+    },
+
+    /**
+     * Generate fix recommendations
+     */
+    generateFixRecommendations() {
+      console.log('\n%c🔧 FIX RECOMMENDATIONS:', 'color: #00ff88; font-weight: bold;');
+
+      if (!this.diagnostics.serviceInitialized) {
+        console.log('\n1. Service Not Initialized:');
+        console.log('   - Check PICOVOICE_ACCESS_KEY in .env file');
+        console.log('   - Install package: npm install @picovoice/porcupine-node');
+        console.log('   - Verify API key is valid at https://console.picovoice.ai/');
+        console.log('   - Check main.js initializes Porcupine service in initializeServices()');
+      }
+
+      if (!this.diagnostics.audioPipelineActive) {
+        console.log('\n2. Audio Pipeline Not Active:');
+        console.log('   - Ensure setupWakeWordDetection() is called in renderer.js');
+        console.log('   - Check startContinuousWakeWordDetection() is called after service initialization');
+        console.log('   - Verify microphone permissions are granted');
+      }
+
+      if (!this.diagnostics.ipcHandlersRegistered) {
+        console.log('\n3. IPC Handlers Not Registered:');
+        console.log('   - Check setupPorcupineIPCHandlers() is called in main.js');
+        console.log('   - Verify handlers are registered early (before window loads)');
+        console.log('   - Check service is injected in Phase 2 of IPC setup');
+      }
+
+      if (this.diagnostics.errors.length === 0 && this.diagnostics.warnings.length === 0) {
+        console.log('\n✅ No issues detected! Wake word detection should be working.');
+        console.log('   If wake word is still not detected:');
+        console.log('   - Check microphone is working');
+        console.log('   - Try adjusting PORCUPINE_SENSITIVITY (default: 0.5)');
+        console.log('   - Verify keyword matches your pronunciation');
+        console.log('   - Check console for any runtime errors');
+      }
+    },
+
+    /**
+     * Test wake word detection manually
+     */
+    async testWakeWordDetection() {
+      console.log('%c🧪 Testing Wake Word Detection...', 'color: #00ffff; font-size: 14px; font-weight: bold;');
+
+      if (!window.wakeWordAPI) {
+        console.error('❌ wakeWordAPI not available');
+        return;
+      }
+
+      // Check status first
+      const status = await window.wakeWordAPI.checkWakeWordStatus();
+      console.log('Service Status:', status);
+
+      if (!status?.success || !status?.isInitialized) {
+        console.error('❌ Service not initialized - cannot test');
+        return;
+      }
+
+      console.log('✅ Service initialized - ready for testing');
+      console.log('   Speak "jarvis" (or your configured keyword) to test detection');
+      console.log('   Monitor console for wake-word:detected events');
+    },
+
+    /**
+     * Monitor events in real-time
+     */
+    startEventMonitoring() {
+      console.log('%c👂 Starting Event Monitoring...', 'color: #00ffff; font-size: 14px; font-weight: bold;');
+
+      if (!window.wakeWordAPI) {
+        console.error('❌ wakeWordAPI not available');
+        return;
+      }
+
+      const events = ['wake-word:initialized', 'wake-word:detected', 'wake-word:activated', 'wake-word:error'];
+      
+      events.forEach(eventName => {
+        window.wakeWordAPI.on(eventName, (data) => {
+          console.log(`%c📢 ${eventName}`, 'color: #00ff88; font-weight: bold;', data);
+        });
+      });
+
+      console.log('✅ Monitoring active - events will be logged to console');
+      console.log('   Run stopEventMonitoring() to stop');
+    },
+
+    /**
+     * Stop event monitoring
+     */
+    stopEventMonitoring() {
+      if (!window.wakeWordAPI) {
+        console.error('❌ wakeWordAPI not available');
+        return;
+      }
+
+      const events = ['wake-word:initialized', 'wake-word:detected', 'wake-word:activated', 'wake-word:error'];
+      
+      events.forEach(eventName => {
+        window.wakeWordAPI.removeAllListeners(eventName);
+      });
+
+      console.log('✅ Event monitoring stopped');
+    },
+
+    /**
+     * Show help
+     */
+    help() {
+      console.log('%c🎤 WAKE WORD LIVE DEBUGGER - Commands', 'color: #00ffff; font-size: 14px; font-weight: bold;');
+      console.log('');
+      console.log('%cDiagnostics:', 'color: #00ff88; font-weight: bold;');
+      console.log('  wakeWordLiveDebugger.runDiagnostics()     - Run comprehensive diagnostics');
+      console.log('  wakeWordLiveDebugger.testWakeWordDetection() - Test wake word detection');
+      console.log('');
+      console.log('%cMonitoring:', 'color: #00ff88; font-weight: bold;');
+      console.log('  wakeWordLiveDebugger.startEventMonitoring() - Start real-time event monitoring');
+      console.log('  wakeWordLiveDebugger.stopEventMonitoring()  - Stop event monitoring');
+      console.log('');
+      console.log('%cQuick Fix:', 'color: #00ff88; font-weight: bold;');
+      console.log('  wakeWordLiveDebugger.runDiagnostics()     - Shows all issues and fixes');
+    }
+  };
+
+  // Expose to window
+  window.wakeWordLiveDebugger = wakeWordLiveDebugger;
+
+  console.log('%c✅ Wake Word Live Debugger ready', 'color: #00ff88; font-weight: bold;');
+  console.log('%cRun: wakeWordLiveDebugger.help() for commands', 'color: #8892b0; font-size: 11px;');
+  console.log('%cRun: wakeWordLiveDebugger.runDiagnostics() to diagnose issues', 'color: #8892b0; font-size: 11px;');
+})();
+

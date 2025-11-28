@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-11-25T16:30:50.740Z",
+  "duration": 5,
+  "metrics": {
+    "samplesAnalyzed": 0,
+    "clippingDetected": 0,
+    "invalidSamples": 0,
+    "dcOffset": 0,
+    "rmsLevels": [],
+    "peakLevels": [],
+    "bufferStates": []
+  },
+  "issues": [],
+  "recommendations": []
+}

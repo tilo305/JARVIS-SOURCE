@@ -1,0 +1,68 @@
+{
+  "errors": [
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764219028576,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764219029561,
+      "verified": false
+    }
+  ],
+  "warnings": [],
+  "fixes": [],
+  "debuggersCreated": [
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764219028576,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764219028576,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764219029561,
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "verificationResults": {
+    "verified": 0,
+    "failed": 2,
+    "total": 2
+  },
+  "executionTime": 6067,
+  "timestamp": "2025-11-27T04:50:29.580Z"
+}

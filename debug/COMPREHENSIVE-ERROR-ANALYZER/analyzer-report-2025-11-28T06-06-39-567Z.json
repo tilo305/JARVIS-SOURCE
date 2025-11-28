@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-11-28T06:06:32.142Z",
+  "errors": [],
+  "warnings": [
+    {
+      "type": "audio_warning",
+      "message": "AudioContext not initialized (may be lazy-loaded)",
+      "timestamp": 1764309999162
+    },
+    {
+      "type": "audio_warning",
+      "message": "AudioWorkletNode not initialized (may be lazy-loaded)",
+      "timestamp": 1764309999162
+    }
+  ],
+  "fixes": [],
+  "debuggersCreated": [],
+  "verificationResults": [],
+  "existingDebuggers": [
+    {
+      "name": "consoleErrorDebugger",
+      "available": true,
+      "type": "runtime_error"
+    },
+    {
+      "name": "scratchyAudioDebugger",
+      "available": true,
+      "type": "audio_error"
+    },
+    {
+      "name": "wakeWordDebugger",
+      "available": true,
+      "type": "unknown"
+    },
+    {
+      "name": "vadDebugger",
+      "available": true,
+      "type": "unknown"
+    }
+  ],
+  "runtime": 7425
+}

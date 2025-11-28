@@ -1,0 +1,127 @@
+{
+  "timestamp": "2025-11-26T00:25:28.804Z",
+  "originalErrors": [
+    {
+      "type": "SERVICE_INIT_FAILURE",
+      "message": "Failed to initialize Ollama: {}",
+      "filename": "src/main.js",
+      "lineno": 300,
+      "colno": 15
+    },
+    {
+      "type": "SERVICE_INIT_FAILURE",
+      "message": "Failed to initialize memory services: {}",
+      "filename": "src/main.js",
+      "lineno": 320,
+      "colno": 15
+    },
+    {
+      "type": "SERVICE_INIT_FAILURE",
+      "message": "Failed to initialize Porcupine: {}",
+      "filename": "src/main.js",
+      "lineno": 365,
+      "colno": 15
+    },
+    {
+      "type": "SERVICE_INIT_FAILURE",
+      "message": "Failed to initialize Voice Bridge: {}",
+      "filename": "src/main.js",
+      "lineno": 340,
+      "colno": 15
+    }
+  ],
+  "fixes": [
+    {
+      "error": {
+        "type": "SERVICE_INIT_FAILURE",
+        "message": "Failed to initialize Ollama: {}",
+        "filename": "src/main.js",
+        "lineno": 300,
+        "colno": 15
+      },
+      "fix": {
+        "type": "SERVICE_INIT_FAILURE",
+        "description": "Fix ollama initialization error handling",
+        "action": "Add proper error handling and logging for ollama initialization",
+        "file": "src/main.js",
+        "fix": "Wrap ollama initialization in try-catch with detailed error logging"
+      },
+      "applied": false
+    },
+    {
+      "error": {
+        "type": "SERVICE_INIT_FAILURE",
+        "message": "Failed to initialize memory services: {}",
+        "filename": "src/main.js",
+        "lineno": 320,
+        "colno": 15
+      },
+      "fix": {
+        "type": "SERVICE_INIT_FAILURE",
+        "description": "Fix memory initialization error handling",
+        "action": "Add proper error handling and logging for memory initialization",
+        "file": "src/main.js",
+        "fix": "Wrap memory initialization in try-catch with detailed error logging"
+      },
+      "applied": false
+    },
+    {
+      "error": {
+        "type": "SERVICE_INIT_FAILURE",
+        "message": "Failed to initialize Porcupine: {}",
+        "filename": "src/main.js",
+        "lineno": 365,
+        "colno": 15
+      },
+      "fix": {
+        "type": "SERVICE_INIT_FAILURE",
+        "description": "Fix porcupine initialization error handling",
+        "action": "Add proper error handling and logging for porcupine initialization",
+        "file": "src/main.js",
+        "fix": "Wrap porcupine initialization in try-catch with detailed error logging"
+      },
+      "applied": false
+    },
+    {
+      "error": {
+        "type": "SERVICE_INIT_FAILURE",
+        "message": "Failed to initialize Voice Bridge: {}",
+        "filename": "src/main.js",
+        "lineno": 340,
+        "colno": 15
+      },
+      "fix": {
+        "type": "SERVICE_INIT_FAILURE",
+        "description": "Fix voice initialization error handling",
+        "action": "Add proper error handling and logging for voice initialization",
+        "file": "src/main.js",
+        "fix": "Wrap voice initialization in try-catch with detailed error logging"
+      },
+      "applied": false
+    }
+  ],
+  "fixResults": [
+    {
+      "success": false,
+      "reason": "No changes needed or pattern not found"
+    },
+    {
+      "success": false,
+      "reason": "No changes needed or pattern not found"
+    },
+    {
+      "success": false,
+      "reason": "No changes needed or pattern not found"
+    },
+    {
+      "success": false,
+      "reason": "No changes needed or pattern not found"
+    }
+  ],
+  "summary": {
+    "totalErrors": 4,
+    "fixesGenerated": 4,
+    "fixesApplied": 0,
+    "fixesFailed": 4
+  }
+}

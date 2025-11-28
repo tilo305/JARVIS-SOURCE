@@ -1,0 +1,156 @@
+{
+  "type": "debugger-verification",
+  "timestamp": "2025-11-27T04:44:19.311Z",
+  "debuggers": {
+    "consoleErrorDebugger": {
+      "name": "Console Error Live Debugger",
+      "globalName": "consoleErrorDebugger",
+      "exists": true,
+      "functional": true,
+      "methods": {
+        "init": true,
+        "getErrors": true,
+        "generateReport": true
+      },
+      "issues": []
+    },
+    "enhancedAnalyzer": {
+      "name": "Enhanced Comprehensive Analyzer",
+      "globalName": "enhancedAnalyzer",
+      "exists": true,
+      "functional": true,
+      "methods": {
+        "run": true,
+        "getReport": true,
+        "getErrors": true,
+        "getWarnings": true
+      },
+      "issues": []
+    },
+    "errorFixer": {
+      "name": "Automated Error Fixer",
+      "globalName": "errorFixer",
+      "exists": true,
+      "functional": true,
+      "methods": {
+        "execute": true,
+        "getReport": true
+      },
+      "issues": []
+    },
+    "vadDebugger": {
+      "name": "VAD Debugger",
+      "globalName": "vadDebugger",
+      "exists": true,
+      "functional": true,
+      "methods": {
+        "initialize": true,
+        "showStats": true,
+        "startMonitoring": true,
+        "stopMonitoring": true
+      },
+      "issues": []
+    }
+  },
+  "apis": {
+    "voiceAPI": {
+      "name": "Voice API",
+      "apiName": "voiceAPI",
+      "exists": true,
+      "methods": {
+        "initialize": true,
+        "sendAudio": true,
+        "startListening": true,
+        "endSpeech": true,
+        "sendTextMessage": true,
+        "interrupt": true,
+        "on": true,
+        "removeListener": true
+      },
+      "issues": []
+    },
+    "voiceBridgeAPI": {
+      "name": "Voice Bridge API",
+      "apiName": "voiceBridgeAPI",
+      "exists": true,
+      "methods": {
+        "initialize": true,
+        "startListening": true,
+        "stopListening": true,
+        "processText": true,
+        "interrupt": true,
+        "on": true
+      },
+      "issues": []
+    },
+    "wakeWordAPI": {
+      "name": "Wake Word API",
+      "apiName": "wakeWordAPI",
+      "exists": true,
+      "methods": {
+        "sendAudioToWakeWord": true,
+        "checkWakeWordStatus": true,
+        "on": true,
+        "removeListener": true
+      },
+      "issues": []
+    },
+    "systemAPI": {
+      "name": "System API",
+      "apiName": "systemAPI",
+      "exists": true,
+      "methods": {
+        "getInfo": true,
+        "getPerformanceMetrics": true
+      },
+      "issues": []
+    },
+    "debuggerAPI": {
+      "name": "Debugger API",
+      "apiName": "debuggerAPI",
+      "exists": true,
+      "methods": {
+        "saveErrors": true,
+        "saveAnalyzerReport": true,
+        "saveErrorFixerReport": true,
+        "saveDebuggerFile": true
+      },
+      "issues": []
+    }
+  },
+  "eventHandlers": {
+    "voiceSttComplete": {
+      "name": "STT Complete",
+      "apiName": "voiceAPI",
+      "event": "voice:stt:complete",
+      "canRegister": true,
+      "issues": []
+    },
+    "voiceAiSpeaking": {
+      "name": "AI Speaking",
+      "apiName": "voiceAPI",
+      "event": "voice:ai:speaking",
+      "canRegister": true,
+      "issues": []
+    },
+    "voiceTtsAudio": {
+      "name": "TTS Audio",
+      "apiName": "voiceAPI",
+      "event": "voice:tts:audio",
+      "canRegister": true,
+      "issues": []
+    },
+    "wakeWordDetected": {
+      "name": "Wake Word Detected",
+      "apiName": "wakeWordAPI",
+      "event": "wake-word:detected",
+      "canRegister": true,
+      "issues": []
+    }
+  },
+  "overall": {
+    "loaded": 4,
+    "failed": 0,
+    "warnings": 0
+  }
+}

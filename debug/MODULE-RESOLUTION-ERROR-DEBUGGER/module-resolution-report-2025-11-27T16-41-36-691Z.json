@@ -1,0 +1,2637 @@
+{
+  "timestamp": "2025-11-27T16:41:36.692Z",
+  "summary": {
+    "importsScanned": 241,
+    "errorsFound": 125,
+    "fixesGenerated": 125
+  },
+  "errors": [
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main-minimal.js",
+      "relativeFile": "src",
+      "importPath": "url",
+      "lineNumber": 2,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main-minimal.js",
+      "relativeFile": "src",
+      "importPath": "path",
+      "lineNumber": 3,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main.js",
+      "relativeFile": "src",
+      "importPath": "path",
+      "lineNumber": 2,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main.js",
+      "relativeFile": "src",
+      "importPath": "url",
+      "lineNumber": 3,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\ipc\\settings-ipc-handlers.js",
+      "relativeFile": "ipc",
+      "importPath": "fs",
+      "lineNumber": 2,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\ipc\\settings-ipc-handlers.js",
+      "relativeFile": "ipc",
+      "importPath": "path",
+      "lineNumber": 3,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\agentic-ollama-service.js",
+      "relativeFile": "services\\ai",
+      "importPath": "fs/promises",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\agentic-ollama-service.js",
+      "relativeFile": "services\\ai",
+      "importPath": "path",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\agentic-ollama-service.js",
+      "relativeFile": "services\\ai",
+      "importPath": "url",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\ollama-server-manager.js",
+      "relativeFile": "services\\ai",
+      "importPath": "child_process",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\hardware\\screen-capture-service.js",
+      "relativeFile": "services\\hardware",
+      "importPath": "fs/promises",
+      "lineNumber": 2,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\hardware\\screen-capture-service.js",
+      "relativeFile": "services\\hardware",
+      "importPath": "path",
+      "lineNumber": 3,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\hardware\\screen-capture-service.js",
+      "relativeFile": "services\\hardware",
+      "importPath": "os",
+      "lineNumber": 4,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\mcp\\mcp-client-service.js",
+      "relativeFile": "services\\mcp",
+      "importPath": "child_process",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\mcp\\mcp-client-service.js",
+      "relativeFile": "services\\mcp",
+      "importPath": "url",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\mcp\\mcp-client-service.js",
+      "relativeFile": "services\\mcp",
+      "importPath": "path",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\security\\permission-manager.js",
+      "relativeFile": "services\\system-control\\security",
+      "importPath": "os",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "os",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "child_process",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "util",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: util",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install util"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "path",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\file-operations.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "fs/promises",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\file-operations.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "path",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\file-operations.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "os",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "os",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "path",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "child_process",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "util",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: util",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install util"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\power-management.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "os",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\power-management.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "child_process",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\power-management.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "util",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: util",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install util"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "os",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "child_process",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "util",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: util",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install util"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "path",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\system-info.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "os",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\system-info.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "child_process",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\system-info.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "util",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: util",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install util"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\window-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "os",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: os",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install os"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\window-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "child_process",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\window-control.js",
+      "relativeFile": "services\\system-control\\tools",
+      "importPath": "util",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: util",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install util"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\env-validator.js",
+      "relativeFile": "utils",
+      "importPath": "url",
+      "lineNumber": 2,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\env-validator.js",
+      "relativeFile": "utils",
+      "importPath": "path",
+      "lineNumber": 3,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\env-validator.js",
+      "relativeFile": "utils",
+      "importPath": "fs",
+      "lineNumber": 4,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\error-logger.js",
+      "relativeFile": "utils",
+      "importPath": "fs",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\error-logger.js",
+      "relativeFile": "utils",
+      "importPath": "path",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\logger.js",
+      "relativeFile": "utils",
+      "importPath": "url",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\logger.js",
+      "relativeFile": "utils",
+      "importPath": "path",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\logger.js",
+      "relativeFile": "utils",
+      "importPath": "fs",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\performance-monitoring.js",
+      "relativeFile": "utils",
+      "importPath": "perf_hooks",
+      "lineNumber": 1,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: perf_hooks",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install perf_hooks"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "child_process",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-error-debugger.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-error-debugger.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-error-debugger.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 13,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\execute-debugger-and-fix-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\execute-debugger-and-fix-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 13,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\execute-debugger-and-fix-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 14,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\fix-all-console-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\fix-all-console-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\fix-all-console-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\organize-source-code-files.js",
+      "relativeFile": "scripts",
+      "importPath": "fs/promises",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\organize-source-code-files.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\restore-main.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\restore-main.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\restore-main.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 13,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-check-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-check-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-check-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "relativeFile": "scripts",
+      "importPath": "child_process",
+      "lineNumber": 17,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 18,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 19,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 20,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "child_process",
+      "lineNumber": 16,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 17,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 18,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 19,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\validate-main.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 15,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\validate-main.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 16,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\validate-main.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 17,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-all-fixes.js",
+      "relativeFile": "scripts",
+      "importPath": "fs/promises",
+      "lineNumber": 16,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-all-fixes.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 17,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-all-fixes.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 18,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "relativeFile": "scripts",
+      "importPath": "child_process",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-audioworklet-setup.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-audioworklet-setup.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-audioworklet-setup.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-env-complete.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-env-complete.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-env-complete.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 6,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-system-control-integration.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 7,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-system-control-integration.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 8,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-system-control-integration.js",
+      "relativeFile": "scripts",
+      "importPath": "fs",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\wait-and-run-enhanced-analyzer.js",
+      "relativeFile": "scripts",
+      "importPath": "child_process",
+      "lineNumber": 14,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\wait-and-run-enhanced-analyzer.js",
+      "relativeFile": "scripts",
+      "importPath": "url",
+      "lineNumber": 15,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\wait-and-run-enhanced-analyzer.js",
+      "relativeFile": "scripts",
+      "importPath": "path",
+      "lineNumber": 16,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\backend-full.test.js",
+      "relativeFile": "tests",
+      "importPath": "url",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\backend-full.test.js",
+      "relativeFile": "tests",
+      "importPath": "path",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "relativeFile": "tests",
+      "importPath": "fs",
+      "lineNumber": 14,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "relativeFile": "tests",
+      "importPath": "path",
+      "lineNumber": 15,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "relativeFile": "tests",
+      "importPath": "url",
+      "lineNumber": 16,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "relativeFile": "tests",
+      "importPath": "perf_hooks",
+      "lineNumber": 17,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: perf_hooks",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install perf_hooks"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "relativeFile": "tests",
+      "importPath": "child_process",
+      "lineNumber": 18,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: child_process",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install child_process"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\env-access-test.js",
+      "relativeFile": "tests",
+      "importPath": "url",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\env-access-test.js",
+      "relativeFile": "tests",
+      "importPath": "path",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\main-smoke-test.js",
+      "relativeFile": "tests",
+      "importPath": "fs",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: fs",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install fs"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\main-smoke-test.js",
+      "relativeFile": "tests",
+      "importPath": "path",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\main-smoke-test.js",
+      "relativeFile": "tests",
+      "importPath": "url",
+      "lineNumber": 13,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\pipeline-test.js",
+      "relativeFile": "tests",
+      "importPath": "url",
+      "lineNumber": 11,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\pipeline-test.js",
+      "relativeFile": "tests",
+      "importPath": "path",
+      "lineNumber": 12,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\pipeline-test.js",
+      "relativeFile": "tests",
+      "importPath": "timers/promises",
+      "lineNumber": 13,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: timers",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install timers"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\supabase-integration-test.js",
+      "relativeFile": "tests",
+      "importPath": "url",
+      "lineNumber": 9,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: url",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install url"
+      }
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\supabase-integration-test.js",
+      "relativeFile": "tests",
+      "importPath": "path",
+      "lineNumber": 10,
+      "isRelative": false,
+      "isAbsolute": false,
+      "error": "Package not found in package.json: path",
+      "suggestion": {
+        "type": "missing_package",
+        "action": "npm install path"
+      }
+    }
+  ],
+  "fixes": [
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main-minimal.js",
+      "line": 2,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main-minimal.js",
+      "line": 3,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main.js",
+      "line": 2,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\src\\main.js",
+      "line": 3,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\ipc\\settings-ipc-handlers.js",
+      "line": 2,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\ipc\\settings-ipc-handlers.js",
+      "line": 3,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\agentic-ollama-service.js",
+      "line": 10,
+      "original": "fs/promises",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\agentic-ollama-service.js",
+      "line": 11,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\agentic-ollama-service.js",
+      "line": 12,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\ai\\ollama-server-manager.js",
+      "line": 8,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\hardware\\screen-capture-service.js",
+      "line": 2,
+      "original": "fs/promises",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\hardware\\screen-capture-service.js",
+      "line": 3,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\hardware\\screen-capture-service.js",
+      "line": 4,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\mcp\\mcp-client-service.js",
+      "line": 7,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\mcp\\mcp-client-service.js",
+      "line": 9,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\mcp\\mcp-client-service.js",
+      "line": 10,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\security\\permission-manager.js",
+      "line": 6,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "line": 6,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "line": 7,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "line": 8,
+      "original": "util",
+      "fixed": "npm install util",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: util"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\application-launcher.js",
+      "line": 9,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\file-operations.js",
+      "line": 6,
+      "original": "fs/promises",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\file-operations.js",
+      "line": 7,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\file-operations.js",
+      "line": 8,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "line": 6,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "line": 7,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "line": 8,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\input-control.js",
+      "line": 9,
+      "original": "util",
+      "fixed": "npm install util",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: util"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\power-management.js",
+      "line": 6,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\power-management.js",
+      "line": 7,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\power-management.js",
+      "line": 8,
+      "original": "util",
+      "fixed": "npm install util",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: util"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "line": 6,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "line": 7,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "line": 8,
+      "original": "util",
+      "fixed": "npm install util",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: util"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\process-control.js",
+      "line": 9,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\system-info.js",
+      "line": 6,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\system-info.js",
+      "line": 7,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\system-info.js",
+      "line": 8,
+      "original": "util",
+      "fixed": "npm install util",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: util"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\window-control.js",
+      "line": 6,
+      "original": "os",
+      "fixed": "npm install os",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: os"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\window-control.js",
+      "line": 7,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\services\\system-control\\tools\\window-control.js",
+      "line": 8,
+      "original": "util",
+      "fixed": "npm install util",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: util"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\env-validator.js",
+      "line": 2,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\env-validator.js",
+      "line": 3,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\env-validator.js",
+      "line": 4,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\error-logger.js",
+      "line": 10,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\error-logger.js",
+      "line": 11,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\logger.js",
+      "line": 10,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\logger.js",
+      "line": 11,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\logger.js",
+      "line": 12,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\utils\\performance-monitoring.js",
+      "line": 1,
+      "original": "perf_hooks",
+      "fixed": "npm install perf_hooks",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: perf_hooks"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "line": 7,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "line": 8,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "line": 9,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\auto-fix-all-errors.js",
+      "line": 10,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-error-debugger.js",
+      "line": 11,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-error-debugger.js",
+      "line": 12,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-error-debugger.js",
+      "line": 13,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-errors.js",
+      "line": 6,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-errors.js",
+      "line": 7,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\check-console-errors.js",
+      "line": 8,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\execute-debugger-and-fix-errors.js",
+      "line": 12,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\execute-debugger-and-fix-errors.js",
+      "line": 13,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\execute-debugger-and-fix-errors.js",
+      "line": 14,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\fix-all-console-errors.js",
+      "line": 6,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\fix-all-console-errors.js",
+      "line": 7,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\fix-all-console-errors.js",
+      "line": 8,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\organize-source-code-files.js",
+      "line": 6,
+      "original": "fs/promises",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\organize-source-code-files.js",
+      "line": 7,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\restore-main.js",
+      "line": 11,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\restore-main.js",
+      "line": 12,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\restore-main.js",
+      "line": 13,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-check-errors.js",
+      "line": 6,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-check-errors.js",
+      "line": 7,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-check-errors.js",
+      "line": 8,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "line": 17,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "line": 18,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "line": 19,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-app-and-debug-comprehensive.js",
+      "line": 20,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "line": 16,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "line": 17,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "line": 18,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\run-enhanced-analyzer-and-capture-errors.js",
+      "line": 19,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\validate-main.js",
+      "line": 15,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\validate-main.js",
+      "line": 16,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\validate-main.js",
+      "line": 17,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-all-fixes.js",
+      "line": 16,
+      "original": "fs/promises",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-all-fixes.js",
+      "line": 17,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-all-fixes.js",
+      "line": 18,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "line": 7,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "line": 8,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "line": 9,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-and-fix-all-errors.js",
+      "line": 10,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-audioworklet-setup.js",
+      "line": 9,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-audioworklet-setup.js",
+      "line": 10,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-audioworklet-setup.js",
+      "line": 11,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-env-complete.js",
+      "line": 10,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-env-complete.js",
+      "line": 11,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-env-complete.js",
+      "line": 12,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "line": 6,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "line": 7,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "line": 8,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-ollama-dependencies.js",
+      "line": 9,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-system-control-integration.js",
+      "line": 7,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-system-control-integration.js",
+      "line": 8,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\verify-system-control-integration.js",
+      "line": 9,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\wait-and-run-enhanced-analyzer.js",
+      "line": 14,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\wait-and-run-enhanced-analyzer.js",
+      "line": 15,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\scripts\\wait-and-run-enhanced-analyzer.js",
+      "line": 16,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\backend-full.test.js",
+      "line": 11,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\backend-full.test.js",
+      "line": 12,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "line": 14,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "line": 15,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "line": 16,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "line": 17,
+      "original": "perf_hooks",
+      "fixed": "npm install perf_hooks",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: perf_hooks"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\end-to-end-audio-test.js",
+      "line": 18,
+      "original": "child_process",
+      "fixed": "npm install child_process",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: child_process"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\env-access-test.js",
+      "line": 11,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\env-access-test.js",
+      "line": 12,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\main-smoke-test.js",
+      "line": 11,
+      "original": "fs",
+      "fixed": "npm install fs",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: fs"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\main-smoke-test.js",
+      "line": 12,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\main-smoke-test.js",
+      "line": 13,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\pipeline-test.js",
+      "line": 11,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\pipeline-test.js",
+      "line": 12,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\pipeline-test.js",
+      "line": 13,
+      "original": "timers/promises",
+      "fixed": "npm install timers",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: timers"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\supabase-integration-test.js",
+      "line": 9,
+      "original": "url",
+      "fixed": "npm install url",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: url"
+    },
+    {
+      "file": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\tests\\supabase-integration-test.js",
+      "line": 10,
+      "original": "path",
+      "fixed": "npm install path",
+      "type": "missing_package",
+      "reason": "Package not found in package.json: path"
+    }
+  ]
+}

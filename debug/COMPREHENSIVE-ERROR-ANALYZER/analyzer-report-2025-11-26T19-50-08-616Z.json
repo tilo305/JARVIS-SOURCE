@@ -1,0 +1,206 @@
+{
+  "errors": [
+    {
+      "type": "runtime_error",
+      "name": "ollamaAPI availability",
+      "message": "ollamaAPI not available",
+      "timestamp": 1764186605605,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Voice Bridge Service",
+      "message": "Voice Bridge Service not initialized",
+      "timestamp": 1764186605605,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Ollama Service",
+      "message": "Ollama Service not initialized",
+      "timestamp": 1764186605605,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764186605611,
+      "verified": false
+    },
+    {
+      "type": "runtime_error",
+      "name": "ollamaAPI availability",
+      "message": "ollamaAPI not available",
+      "timestamp": 1764186608585,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Voice Bridge Service",
+      "message": "Voice Bridge Service not initialized",
+      "timestamp": 1764186608585,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Ollama Service",
+      "message": "Ollama Service not initialized",
+      "timestamp": 1764186608585,
+      "verified": false
+    },
+    {
+      "type": "service_error",
+      "name": "Wake Word Service",
+      "message": "Wake Word Service not initialized",
+      "timestamp": 1764186608592,
+      "verified": false
+    }
+  ],
+  "warnings": [],
+  "fixes": [
+    {
+      "type": "runtime_error",
+      "fixInfo": {
+        "description": "Runtime API error",
+        "steps": [
+          "Check API availability in preload script",
+          "Verify IPC handlers are registered",
+          "Check for missing method implementations",
+          "Verify event listener support"
+        ],
+        "source": "@gHiDrA eNgInEeRiNg.md - Runtime Error Patterns"
+      },
+      "status": "documented",
+      "errors": [
+        {
+          "type": "runtime_error",
+          "name": "ollamaAPI availability",
+          "message": "ollamaAPI not available",
+          "timestamp": 1764186605605,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "type": "runtime_error",
+      "fixInfo": {
+        "description": "Runtime API error",
+        "steps": [
+          "Check API availability in preload script",
+          "Verify IPC handlers are registered",
+          "Check for missing method implementations",
+          "Verify event listener support"
+        ],
+        "source": "@gHiDrA eNgInEeRiNg.md - Runtime Error Patterns"
+      },
+      "status": "documented",
+      "errors": [
+        {
+          "type": "runtime_error",
+          "name": "ollamaAPI availability",
+          "message": "ollamaAPI not available",
+          "timestamp": 1764186605605,
+          "verified": false
+        },
+        {
+          "type": "runtime_error",
+          "name": "ollamaAPI availability",
+          "message": "ollamaAPI not available",
+          "timestamp": 1764186608585,
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "debuggersCreated": [
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Voice Bridge Service",
+          "message": "Voice Bridge Service not initialized",
+          "timestamp": 1764186605605,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Ollama Service",
+          "message": "Ollama Service not initialized",
+          "timestamp": 1764186605605,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764186605611,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "name": "service-error-live-debugger",
+      "type": "service_error",
+      "path": "debug/SERVICE-ERROR/service-error-live-debugger.js",
+      "code": "/**\n * ${errorType} Live Debugger\n * \n * Based on: @gHiDrA eNgInEeRiNg.md and @aUdIo PrOcEsSiNg.md\n * \n * Auto-generated debugging tool for: ${errorType}\n */\n\n(function() {\n  'use strict';\n  \n  const ${errorType}Debugger = {\n    errors: [],\n    startTime: Date.now(),\n    \n    async runDiagnostics() {\n      console.log('🔍 ${errorType} Debugger: Running diagnostics...');\n      // Add specific diagnostics here\n      return this.errors;\n    },\n    \n    getErrors() {\n      return [...this.errors];\n    },\n    \n    exportReport() {\n      return {\n        timestamp: new Date().toISOString(),\n        errors: this.errors,\n        executionTime: Date.now() - this.startTime\n      };\n    }\n  };\n  \n  window.${errorType}Debugger = ${errorType}Debugger;\n  \n  console.log('✅ ${errorType} Debugger loaded');\n})();\n",
+      "created": true,
+      "errors": [
+        {
+          "type": "service_error",
+          "name": "Voice Bridge Service",
+          "message": "Voice Bridge Service not initialized",
+          "timestamp": 1764186605605,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Ollama Service",
+          "message": "Ollama Service not initialized",
+          "timestamp": 1764186605605,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764186605611,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Voice Bridge Service",
+          "message": "Voice Bridge Service not initialized",
+          "timestamp": 1764186608585,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Ollama Service",
+          "message": "Ollama Service not initialized",
+          "timestamp": 1764186608585,
+          "verified": false
+        },
+        {
+          "type": "service_error",
+          "name": "Wake Word Service",
+          "message": "Wake Word Service not initialized",
+          "timestamp": 1764186608592,
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "verificationResults": {
+    "verified": 0,
+    "failed": 8,
+    "total": 8
+  },
+  "executionTime": 8040,
+  "timestamp": "2025-11-26T19:50:08.606Z"
+}

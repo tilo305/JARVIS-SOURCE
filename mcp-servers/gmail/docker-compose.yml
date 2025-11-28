@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  gmail-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gmail-mcp-server
+    environment:
+      # Gmail account
+      - GMAIL_USER_EMAIL=${GMAIL_USER_EMAIL}
+      
+      # OAuth 2.0 Credentials (from Google Cloud Console)
+      - GMAIL_CLIENT_ID=${GMAIL_CLIENT_ID}
+      - GMAIL_CLIENT_SECRET=${GMAIL_CLIENT_SECRET}
+      
+      # Refresh Token (obtain from OAuth 2.0 Playground)
+      - GMAIL_REFRESH_TOKEN=${GMAIL_REFRESH_TOKEN}
+      
+      # Token storage
+      - GMAIL_TOKEN_FILE=/app/token.json
+      
+      # Transport (stdio for AI integration, sse for remote)
+      - TRANSPORT=${TRANSPORT:-stdio}
+      
+      # Port for SSE transport
+      - PORT=8080
+    volumes:
+      # Persist token file
+      - ./token:/app
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+

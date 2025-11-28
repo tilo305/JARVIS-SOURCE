@@ -1,0 +1,91 @@
+{
+  "timestamp": "2025-11-24T00:49:59.343Z",
+  "tests": [
+    {
+      "name": "Processor Files",
+      "status": "PASSED",
+      "files": [
+        {
+          "name": "audio-capture-processor.js",
+          "path": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\public\\audio-capture-processor.js",
+          "exists": true,
+          "hasRegisterProcessor": true,
+          "hasClass": true,
+          "hasProcessMethod": true,
+          "size": 10404
+        },
+        {
+          "name": "audio-playback-processor.js",
+          "path": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\public\\audio-playback-processor.js",
+          "exists": true,
+          "hasRegisterProcessor": true,
+          "hasClass": true,
+          "hasProcessMethod": true,
+          "size": 3676
+        }
+      ]
+    },
+    {
+      "name": "Integration",
+      "status": "PASSED",
+      "checks": [
+        {
+          "file": "renderer.js",
+          "exists": true,
+          "hasAudioWorklet": true,
+          "hasAddModule": true,
+          "hasAudioWorkletNode": true,
+          "has50msDelay": true,
+          "hasAudioContext": true
+        },
+        {
+          "file": "audio-manager.js",
+          "exists": true,
+          "hasAudioWorklet": true,
+          "hasAddModule": true,
+          "hasAudioWorkletNode": true,
+          "has50msDelay": true,
+          "hasAudioContext": true
+        },
+        {
+          "file": "main.js",
+          "exists": true,
+          "hasAudioWorklet": false,
+          "hasAddModule": false,
+          "hasAudioWorkletNode": false,
+          "has50msDelay": false,
+          "hasAudioContext": false
+        }
+      ]
+    },
+    {
+      "name": "Sample Rates",
+      "status": "PASSED",
+      "rates": [
+        {
+          "file": "audio-capture-processor.js",
+          "has48000": true,
+          "has16000": true,
+          "hasSampleRate": true
+        },
+        {
+          "file": "audio-playback-processor.js",
+          "has48000": true,
+          "has16000": false,
+          "hasSampleRate": false
+        }
+      ]
+    },
+    {
+      "name": "Common Issues",
+      "status": "PASSED",
+      "issues": []
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "main.js: No AudioWorklet usage found"
+  ],
+  "fixes": [],
+  "recommendations": []
+}

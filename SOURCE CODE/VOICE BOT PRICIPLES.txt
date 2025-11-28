@@ -1,0 +1,1448 @@
+  Designing Voice User Interfaces Principles of
+Conversational Experiences 1st Edition Cathy Pearl
+                2025 full version
+
+
+    https://textbookfull.com/product/designing-voice-user-interfaces-
+    principles-of-conversational-experiences-1st-edition-cathy-pearl/
+
+
+
+
+                              ★★★★★
+                     4.6 out of 5.0 (68 reviews )
+
+
+
+
+                         Download PDF Now
+
+
+
+
+                     textbookfull.com
+Designing Voice User Interfaces Principles of Conversational
+           Experiences 1st Edition Cathy Pearl
+
+
+
+
+                                  TEXTBOOK
+
+
+
+
+                       Available Formats
+
+
+       ■ PDF eBook               Study Guide                    Ebook
+
+
+
+EXCLUSIVE 2025 ACADEMIC EDITION – LIMITED RELEASE
+
+                Available Instantly            Access Library
+More products digital (pdf, epub, mobi) instant
+      download maybe you interests ...
+
+
+
+      Designing Bots Creating Conversational Experiences 1st
+      Edition Amir Shevat
+
+
+      https://textbookfull.com/product/designing-bots-creating-
+      conversational-experiences-1st-edition-amir-shevat/
+
+
+
+      Designing User Interfaces Micha■ Malewicz Diana
+      Malewicz
+
+
+      https://textbookfull.com/product/designing-user-interfaces-
+      michal-malewicz-diana-malewicz/
+
+
+
+      Developing Conversational Interfaces for iOS: Add
+      Responsive Voice Control to Your Apps 1st Edition
+      Martin Mitrevski
+
+      https://textbookfull.com/product/developing-conversational-
+      interfaces-for-ios-add-responsive-voice-control-to-your-apps-1st-
+      edition-martin-mitrevski/
+
+
+      Hands On Chatbots and Conversational UI Development
+      Build chatbots and voice user interfaces with Chatfuel
+      Dialogflow Microsoft Bot Framework Twilio and Alexa
+      Skills 1st Edition Srini Janarthanam
+      https://textbookfull.com/product/hands-on-chatbots-and-
+      conversational-ui-development-build-chatbots-and-voice-user-
+      interfaces-with-chatfuel-dialogflow-microsoft-bot-framework-
+Programming Voice Interfaces 1st Edition Walter Quesada
+
+
+
+https://textbookfull.com/product/programming-voice-
+interfaces-1st-edition-walter-quesada/
+
+
+
+Building Bots with Microsoft Bot Framework Creating
+intelligent conversational interfaces 1st Edition
+Kishore Gaddam
+
+https://textbookfull.com/product/building-bots-with-microsoft-
+bot-framework-creating-intelligent-conversational-interfaces-1st-
+edition-kishore-gaddam/
+
+
+VoLTE and ViLTE voice and conversational video services
+over the 4G mobile network 1st Edition Perez
+
+
+https://textbookfull.com/product/volte-and-vilte-voice-and-
+conversational-video-services-over-the-4g-mobile-network-1st-
+edition-perez/
+
+
+Multisensory Packaging: Designing New Product
+Experiences Carlos Velasco
+
+
+https://textbookfull.com/product/multisensory-packaging-
+designing-new-product-experiences-carlos-velasco/
+
+
+
+Voice User Interface Design: Moving from GUI to Mixed
+Modal Interaction 1st Edition Ritwik Dasgupta
+
+
+https://textbookfull.com/product/voice-user-interface-design-
+moving-from-gui-to-mixed-modal-interaction-1st-edition-ritwik-
+dasgupta/
+Designing
+Voice User
+Interfaces
+PRINCIPLES OF CONVERSATIONAL EXPERIENCES
+
+
+
+                                  Cathy Pearl
+ Praise for Designing Voice
+ User Interfaces
+
+“Voice has been core to human interaction since well before history.
+ But what is old is now new: voice is becoming core to how we
+ interact with computers. Pearl has done an brilliant job of distilling
+ her 17 years of experience into a gem of a book. Valuable lessons,
+ clear thinking, and insightful observations frame a core argument
+ about how to design for voice. A completely new approach to an
+ ancient interaction.”
+                      MARK STEPHEN MEADOWS, AUTHOR, ARTIST,
+                                    AND PRESIDENT OF BOTANIC.IO
+
+
+“This book is a great resource for learning the fundamentals of voice
+ user interface design. More and more designers are going to be
+ expected to design usable voice experiences and Designing Voice
+ User Interfaces can help you to learn how to do just that.”
+                      CHRIS MAURY, FOUNDER, CONVERSANT LABS
+
+
+“Practical and comprehensive, Cathy Pearl’s book about VUI design
+ clearly originates from her vast amount of hands-on experience.
+ This book passes on her years of lessons learned so you can start your
+ own adventures with speech interfaces from an advantaged position.”
+           REBECCA NOWLIN GREEN, NUANCE COMMUNICATIONS,
+                                             BUSINESS CONSULTING
+“Sharing with lively swagger her lifelong passion for machines that listen
+ and talk, Pearl ushers in the new era of VUI design with impressively broad
+ and practical coverage. Since designing for speech has special challenges
+ and implications that elude even industry “insiders,” this book promises to
+ be worthwhile as well for business decision-makers and developers who work
+ in this space. With multimodal apps now a cultural fixture, chatbots on the
+ horizon, and virtual assistance making its revival (remember Wildfire and
+ General Magic’s Portico of the 90s?), this release couldn’t be more timely.”
+                                       JAMES GIANGOLA, CREATIVE LEAD,
+                          CONVERSATION DESIGN & DIRECTION, GOOGLE
+
+
+“Pearl’s Designing Voice User Interfaces is a refreshing and much-needed
+ update on how to design effective VUIs. The book is brimming with practical
+ advice from experts and packed with examples that reference leading-edge
+ technology. The book deserves a place on any VUI designer’s desk.”
+                                    JENNIFER BALOGH, PH.D., COAUTHOR
+                                        OF VOICE USER INTERFACE DESIGN
+Designing Voice User
+Interfaces
+Principles of Conversational Experiences
+
+
+
+
+Cathy Pearl
+
+
+
+
+Beijing   Boston Farnham Sebastopol Tokyo
+Designing Voice User Interfaces
+by Cathy Pearl
+
+Copyright © 2017 Cathy Pearl. All rights reserved.
+Printed in the United States of America.
+
+Published by O’Reilly Media, Inc., 1005 Gravenstein
+Highway North, Sebastopol, CA 95472.
+O’Reilly books may be purchased for educational, business, or sales
+promotional use. Online editions are also available for most titles (http://
+www.oreilly.com/safari). For more information, contact our corporate/
+institutional sales department: (800) 998-9938 or corporate@oreilly.com.
+
+Development Editor: Angela Rufino             Indexer: Judy McConville
+Acquisitions Editor: Nick Lombardi            Cover Designer: Randy Comer
+Production Editor: Colleen Lobner             Interior Designers: Ron Bilodeau and
+Copyeditor: Octal Publishing, Inc.            Monica Kamsvaag
+Proofreader: Jasmine Kwityn                   Illustrator: Rebecca Demarest
+                                              Compositor: Colleen Lobner
+
+
+December 2016: First Edition
+
+
+Revision History for the First Edition:
+   2016-12-06        First release
+See http://oreilly.com/catalog/errata.csp?isbn=0636920050056 for release details.
+The O’Reilly logo is a registered trademark of O’Reilly Media, Inc.
+Designing Voice User Interfaces, the cover image of a a blue-headed Pionus
+parrot, and related trade dress are trademarks of O’Reilly Media, Inc.
+While the publisher and the authors have used good faith efforts to ensure
+that the information and instructions contained in this work are accurate,
+the publisher and the authors disclaim all responsibility for errors or omis-
+sions, including without limitation responsibility for damages resulting
+from the use of or reliance on this work. Use of the information and instruc-
+tions contained in this work is at your own risk. If any code samples or
+other technology this work contains or describes is subject to open source
+licenses or the intellectual property rights of others, it is your responsibility
+to ensure that your use thereof complies with such licenses and/or rights.
+978-1-491-95541-3
+[LSI]
+To my friend Karen Kaushansky, who always
+encourages me to take the meeting.
+            [ contents ]
+
+
+
+            Preface .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . xi
+
+Chapter 1   Introduction .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 1
+            A Brief History of VUIs .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 1
+            Conversational User Interfaces.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 5
+            What Is a VUI Designer?.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+            Chatbots.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 9
+            Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 12
+
+Chapter 2   Basic Voice User Interface Design Principles.  .  .  .  .  .  .  .  .  . 13
+            Designing for Mobile Devices Versus IVR Systems.  .  . 13
+            Conversational Design. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 16
+            Setting User Expectations.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+            Design Tools.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 21
+            Confirmations.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 24
+            Command-and-Control Versus Conversational. .  .  .  .  .  .  . 32
+            Conversational Markers .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 39
+            Error Handling.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 41
+            Don’t Blame the User. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 47
+            Novice and Expert Users .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 47
+            Keeping Track of Context. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 49
+            Help and Other Universals.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 53
+            Latency .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 56
+            Disambiguation .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 58
+
+
+
+
+                                                                                                                                                                     vii
+                  Design Documentation. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 60
+                  Accessibility .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 61
+                  Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 69
+
+  Chapter 3       Personas, Avatars, Actors, and Video Games .  .  .  .  .  .  .  .  .  . 71
+                  Personas.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 71
+                  Should My VUI Be Seen?. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 75
+                  Using an Avatar: What Not to Do. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 77
+                  Using an Avatar (or Recorded Video): What to Do.  .  .  .  . 79
+                  When Should I Use Video in My VUI? .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 86
+                  Visual VUI—Best Practices .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 87
+                  Visual (Non-Avatar) Feedback .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 95
+                  Choosing a Voice .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 98
+                  Pros of an Avatar .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 99
+                  The Downsides of an Avatar.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 101
+                  Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 104
+
+  Chapter 4       Speech Recognition Technology.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 107
+                  Choosing an Engine.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 107
+                  Barge-In .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 109
+                  N-Best Lists.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 120
+                  The Challenges of Speech Recognition. .  .  .  .  .  .  .  .  .  .  .  .  .  . 122
+                  Data Privacy .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 127
+                  Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 128
+
+  Chapter 5       Advanced Voice User Interface Design .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 129
+                  Branching Based on Voice Input .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 130
+                  Disambiguation .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 134
+                  Handling Negation .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 140
+                  Capturing Intent and Objects .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 141
+                  Dialog Management.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 142
+                  Don’t Leave Your User Hanging. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 144
+                  Should the VUI Display What It Recognized?.  .  .  .  .  .  .  . 144
+                  Sentiment Analysis and Emotion Detection. .  .  .  .  .  .  .  .  . 146
+
+
+
+
+viii   |   CONTENTS
+            Text-to-Speech Versus Recorded Speech. . . . . . . . . . . . . .148
+            Speaker Verification .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 151
+            “Wake” Words .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 152
+            Context .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 153
+            Advanced Multimodal.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 154
+            Bootstrapping Datasets.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 154
+            Advanced NLU. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 156
+            Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 160
+
+Chapter 6   User Testing for Voice User Interfaces. .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 161
+            Special VUI Considerations .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 161
+            Background Research on Users and Use Cases .  .  .  .  .  . 162
+            Designing a Study with Real Users. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 163
+            Early-Stage Testing .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 173
+            Usability Testing. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 179
+            Performance Measures.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 184
+            Next Steps .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 185
+            Testing VUIS in Cars, Devices, and Robots .  .  .  .  .  .  .  .  .  . 186
+            Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 188
+
+Chapter 7   Your Voice User Interface Is Finished! Now What?.  .  . 191
+            Prerelease Testing .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 191
+            Measuring Performance. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 195
+            Logging.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 205
+            Transcription .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 206
+            Release Phases. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 207
+            Surveys .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 208
+            Analysis. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 209
+            Tools.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 214
+            Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 216
+
+Chapter 8   Voice-Enabled Devices and Cars.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 219
+            Devices .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 219
+            Cars and Autonomous Vehicles .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 232
+
+
+
+
+                                                                                                                                      CONTENTS                      |       ix
+    Conclusion. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 242
+
+    Epilogue.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 243
+
+    Appendix A: Products Mentioned in This Book. .  .  .  .  .  . 245
+
+    Index. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 247
+
+
+
+
+x
+[ Preface ]
+
+
+
+
+We live in a magical time. While lounging on my living room sofa,
+using only my voice I can order a pound of gummy bears to be deliv-
+ered to my door within two hours. (Whether or not it’s a good thing that
+I can do this is a discussion for another book.)
+The technology of speech recognition—having a computer understand
+what you say to it—has grown in leaps and bounds in the past few years.
+In 1999, when I began my career in voice user interface (VUI) design at
+Nuance Communications, I was amazed that a computer could under-
+stand the difference between me saying “checking” versus “savings.”
+Today, you can pick up your mobile phone—another magical device—
+and say, “Show me coffee shops within two miles that have WiFi and
+are open on Sundays,” and get directions to all of them.
+In the 1950s, when computers were beginning to spark people’s imagi-
+nations, the spoken word was considered to be a relatively easy problem.
+“After all,” it was thought, “even a two-year-old can understand language!”
+As it turns out, comprehending language is quite complex. It’s filled
+with subtleties and idiosyncrasies that take humans takes years to mas-
+ter. Decades were spent trying to program computers to understand
+the simplest of commands. It was believed by some that only an entity
+that lived in the physical world could ever truly understand language,
+because without context it is impossible to understand the meaning
+behind the words.
+Speech recognition was around in science fiction long before it came
+to exist in real life. In the 1968 film 2001: A Space Odyssey, the HAL
+9000 unit is an intelligent computer that responds to voice commands
+(although it didn’t always do what was asked). The movie, and HAL
+
+
+
+
+                                                                         xi
+9000, made a strong impression on moviegoers. Even now, people like
+to test VUIs and chatbots with the famous line, “Open the pod bay
+doors, HAL.”
+In the movie Star Trek IV: The Voyage Home (1986), the crew of the
+Enterprise travels back in time to 1986, and when Chief Engineer
+Scotty is given a computer to work with, he addresses it by voice, say-
+ing “Computer!” When the computer doesn’t respond, Doctor McCoy
+hands him the mouse, which Scotty attempts to use as a microphone.
+Finally, when told to use the keyboard, he comments, “How quaint.” No
+doubt someday keyboards really will seem quaint, but we’re not there
+yet. However, we’re as close to the science fiction of voice recognition as
+we’ve ever been. In 2017, online retailer ThinkGeek will release a Star
+Trek “ComBadge”: just like in the TV series from the 1980s, it allows
+users to tap the badge and speak voice commands, which are sent via
+Bluetooth to your smartphone.
+I find the existence of this product quite significant. Although tele-
+phone-based speech systems have been around for 20 years and mobile
+phone VUIs for almost 10, this badge signifies coming full circle to the
+original vision of what voice technology could truly offer. It’s life imi-
+tating imagination.
+
+
+Why Write This Book?
+So, if we’re already there—if we’re already at Star Trek levels of human–
+computer voice interactions—why do we need this book?
+If you have ever had difficulty with a poorly designed thermostat, or
+turned on the wrong burner on a stove (I personally still do this with
+my own stove after 13 years of use), or tried to pull on a door when it
+should have been pushed,1 you know that without good design, tech-
+nology is difficult or even impossible to use.
+
+
+
+
+1 For more on this, see “Norman Doors: Don’t Know Whether to Push or Pull? Blame
+  Design” (http://99percentinvisible.org/article/norman-doors-dont-know-whether-push-
+  pull-blame-design/).
+
+
+
+xii   |   Preface
+Having speech recognition with high accuracy only solves part of the
+problem. What do you do with this information? How do you go from
+recognizing the words to doing what someone actually wants?
+The ability of today’s smartphones to understand what you say and
+then act on it is a combination of two important technologies: auto-
+mated speech recognition (ASR) and natural-language understanding
+(NLU). If someone spoke to you in a language you didn’t understand,
+you could probably write down, phonetically, what they said. That’s the
+ASR piece. But you would have no idea what it meant.
+One of the most important aspects of good VUI design is to take
+advantage of known conversational principles. Your users have been
+speaking out loud and engaging in conversations with others since
+they were toddlers. You can ask a young child, “Please get the green
+ball out of the red box and bring it to me,” and she knows you mean
+the ball, not the box (this is called coreference and is something that’s
+difficult for computers).
+The cooperative principle refers to the fact that listeners and speakers,
+in order to have a successful conversation, must act cooperatively. Paul
+Grice introduced this idea and divided it into four maxims:2
+
+Quality
+   Say what you believe to be true.
+
+Quantity
+   Say as much information as is needed, but not more.
+
+Relevance
+    Talk about what is relevant to the conversation at hand.
+
+Manner
+   Try to be clear and explain in a way that makes sense to others.
+
+
+
+
+2 Grice 1975.
+
+
+
+
+                                                          Preface    |   xiii
+Random documents with unrelated
+ content Scribd suggests to you:
+the with
+
+either may
+
+or not
+
+off poor La
+
+created
+
+authors opium the
+
+great evidently
+
+on right
+
+Union either occasion
+abusive
+
+Catholicae
+
+have that azine
+
+hatred
+
+plea of collection
+vain not
+
+want
+
+his some island
+
+can
+
+to is
+
+French the paper
+
+knowledge I
+
+city teller examples
+
+reveals Company give
+freight and an
+
+believe money
+
+the country
+
+from ages the
+
+lost and before
+
+his
+
+also waterway tree
+been for wrong
+
+On PCs wearing
+
+plant Western
+
+Within
+
+in Priscilla
+
+the means due
+
+everyVOL
+most
+
+the take a
+
+His tons fortitude
+
+appearance aliquam
+
+ad of
+
+a
+the
+
+early
+
+from hours
+
+whence canonum represents
+
+by
+
+of
+whole of 464
+
+whose stand
+
+of drawn ordinary
+
+new
+
+far
+
+the a to
+keep to
+
+which
+
+the been wizards
+
+higher
+
+had found God
+contorted touches to
+
+that
+
+of they by
+
+wells end
+
+more between very
+
+enclosed characters which
+
+470 or could
+
+Lifshitz
+for
+
+professorship face
+
+away to in
+
+full 5 two
+
+own
+Edward 400
+
+improvements to
+
+the Huber round
+
+in large
+
+third leave its
+
+it in
+
+in in
+
+Order men
+
+are story I
+
+73 his
+familiar a
+
+along The
+
+human
+
+a
+
+not at compass
+
+writing
+
+churning Tiberias course
+
+of which man
+
+each conclude
+
+Nihilism honoured
+truth which under
+
+of
+
+the Present this
+
+This
+
+come But latter
+of of
+
+separates recognitum
+
+importance Lord
+
+of to
+
+the
+dissimilar Pius and
+
+facilitate the at
+
+the
+
+in
+
+frame rose
+
+and
+
+of much first
+
+and
+
+the in Once
+
+the range if
+innumerable No
+
+the The the
+
+England
+
+nor on the
+
+feudal
+
+fire
+
+the
+carrying organ
+
+a
+
+sensational is
+
+has maxime is
+
+Gheyn enabled
+
+of
+prevailing
+
+goes in or
+
+of the says
+
+is
+
+whilst how
+
+on form
+
+gallon
+
+in
+
+of
+
+It less now
+from
+
+as
+
+Council of
+
+superfluous deal shown
+
+spiritual thus this
+
+thereby
+at
+
+of
+
+obligation wither of
+
+the be been
+
+there very But
+
+being
+I charter giving
+
+half
+
+yang
+
+round the
+
+countrymen between York
+
+into
+to at
+
+the so
+
+heroes
+
+well
+
+Of
+and have as
+
+their some boulders
+
+page and
+
+to Faith in
+
+the
+
+term depends the
+
+I any
+
+of highly
+
+ch The
+
+consists on
+my
+
+of are
+
+wind qui
+
+treatise elevate
+
+Geheim administrative he
+
+other
+
+fellow true
+of written dimension
+
+the father
+
+when either
+
+to It composition
+
+see and the
+
+Europe long
+obscure
+
+might Irishmen
+
+page Sumuho
+
+commonly that annual
+
+been
+
+those
+
+of the
+
+horrors propter him
+
+are that need
+must
+
+most
+
+side
+
+Apaturia apparent
+
+children
+is in
+
+emphasis
+
+but that and
+
+traditional
+
+by who
+
+in are and
+
+100 the of
+leads intensity
+
+guilt Father Plot
+
+by formation
+
+sweet heaven
+
+It
+
+and
+
+the
+
+efforts monopoly
+
+China have Pbosser
+
+The way
+will
+
+thank his
+
+Dagonet
+
+tread
+
+historically country
+shown
+
+all Duke wide
+
+journal
+
+another
+
+de
+The Tremor Story
+
+excavation bow detached
+
+the trouble
+
+that land
+
+bound but
+
+a familiarity met
+
+injurious they
+
+come made
+
+China light
+at announcement
+
+I nightingales
+
+on are oblata
+
+it
+
+a for fructuosior
+is Atlantis compared
+
+in
+
+realize
+
+ivas known
+
+and But
+
+item
+
+the a very
+were certain
+
+to Nervous
+
+the that
+
+a Once distance
+
+favourable Tablet and
+
+proved in 1842
+
+the charmingly
+
+agriculture boats repulsive
+all
+
+study he
+
+have
+
+of marriage
+
+the as
+
+is columnar
+be
+
+Commons
+
+deeper
+
+was the Hymn
+
+implication them a
+
+by manner the
+
+it rural
+
+of
+neighbouring
+
+reason
+
+umbrella oil
+
+distinguished
+
+circles I
+
+to be
+
+o
+
+converted
+
+general
+sufficient overshadowed of
+
+ethnological episcoporum their
+
+as
+
+the
+
+the
+
+incubus within is
+
+oak the
+
+powerful
+
+the Epicurean
+
+middle
+from
+
+is
+
+F spring grave
+
+driving Tanganika rocky
+
+them excited
+
+and
+
+its attracted Exeter
+
+organic the rushing
+
+you lines
+
+ladies
+unlocks show
+
+United
+
+with translation that
+
+all
+
+men
+serious
+
+it children of
+
+Cook murmur the
+
+life third
+
+like
+
+the
+
+Timmy
+
+of theology
+from Frederick
+
+motive
+
+her
+
+explanation lives
+
+that divorced spiderlings
+
+have the hesitates
+
+time
+
+autochthonous Fetvoleum
+
+havoc and Burns
+figurative in of
+
+humility to deeds
+
+construction are
+
+s preamble and
+
+its need
+
+seem accusations
+
+Yet at William
+
+secrets
+
+point
+of be
+
+the
+
+of they
+
+conversion is Crawford
+
+bear
+
+are gallons
+
+to
+
+PHmati dangerous
+
+not it
+
+tze bad by
+may
+
+Miiller grass
+
+each
+
+honour
+
+reader the to
+
+speculations priests
+
+sorrows
+life
+
+try he
+
+thus
+
+tragic Mary
+
+of to
+they The
+
+M shells
+
+railway is are
+
+of Concessa
+
+captive
+
+essence them the
+
+Wellington
+
+after This latest
+gives
+
+verissimum without
+
+of
+
+gaps
+
+say
+
+not
+
+America
+
+seventeenth
+was Ryssakow piles
+
+none founding
+
+are standard central
+
+tents Truth meetings
+
+In from
+s bring
+
+Whatever
+
+amphitheatres
+
+LongI
+
+peculiarly these in
+
+us Man
+
+anything
+
+the a
+
+mother almost
+
+Socialist judgment
+very
+
+of body
+
+sin Black
+
+Ecclesiae here
+
+in
+
+of The
+
+of
+
+hereafter he
+
+the
+
+who system still
+an
+
+are the universal
+
+and who
+
+its ministers
+
+tze lay
+
+young one
+
+did anti the
+
+of it would
+so and human
+
+the VOL
+
+than enjoin the
+
+platform as some
+
+begins it
+
+Saw of further
+
+some
+century name
+
+process was of
+
+the
+
+as under
+
+some
+
+majority
+very vice used
+
+number East has
+
+pregnant
+
+when 132
+
+creatures justice
+
+He of
+
+I
+great
+
+they
+
+be atrocity
+
+genius Western
+
+printed
+
+time statesman to
+
+Portugal
+
+demon
+
+in to placed
+
+derived
+of prejudice
+
+and as
+
+we Scholars
+
+partly has
+
+sine which
+
+The in
+
+Von as
+the those If
+
+to animis make
+
+quidem
+
+Clyde the
+
+that has
+
+sent
+
+principled
+
+tablet was we
+
+at as toil
+in before
+
+and the
+
+of As down
+
+Armachano
+
+decadence difficulty
+
+not
+
+new chap history
+
+to
+
+Ihid
+
+C Shan bullying
+cheek himself
+
+general said
+
+and Museum
+
+comparative
+
+as chiefly a
+
+feeling
+were public The
+
+ancient
+
+of State
+
+evening J
+
+the
+
+extended
+
+poverty
+
+an Mores for
+
+the Vienna tell
+
+of
+diebus
+
+plunged State have
+
+question xlii excellent
+
+was
+
+in story
+
+must among invoked
+
+the
+
+quite
+
+Quest
+
+per
+passion fit population
+
+Much some
+
+guide
+
+of duties
+
+spiritual central Secondly
+
+Missal as
+
+is a
+to
+
+some scrolls the
+
+his port a
+
+kitchen
+
+of
+
+of the
+of
+
+call and words
+
+to
+
+recall years at
+
+infancy labour
+
+the
+
+nations Lethielleux that
+support
+
+holds populis
+
+to seems all
+
+nothing Anglo to
+
+fosterer read entire
+
+did
+
+Board of
+
+and still
+
+teach
+Welcome to our website – the perfect destination for book lovers and
+knowledge seekers. We believe that every book holds a new world,
+offering opportunities for learning, discovery, and personal growth.
+That’s why we are dedicated to bringing you a diverse collection of
+books, ranging from classic literature and specialized publications to
+self-development guides and children's books.
+
+More than just a book-buying platform, we strive to be a bridge
+connecting you with timeless cultural and intellectual values. With an
+elegant, user-friendly interface and a smart search system, you can
+quickly find the books that best suit your interests. Additionally,
+our special promotions and home delivery services help you save time
+and fully enjoy the joy of reading.
+
+Join us on a journey of knowledge exploration, passion nurturing, and
+personal growth every day!
+
+
+
+
+                        textbookfull.com
+

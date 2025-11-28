@@ -1,0 +1,219 @@
+{
+  "type": "ipc-handler-verification",
+  "timestamp": "2025-11-27T04:44:19.309Z",
+  "handlers": {
+    "systemInfo": {
+      "name": "System Info",
+      "api": "systemAPI",
+      "method": "getInfo",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true,
+        "platform": "win32",
+        "arch": "x64",
+        "nodeVersion": "22.21.1",
+        "electronVersion": "38.7.1",
+        "chromeVersion": "140.0.7339.249",
+        "v8Version": "14.0.365.10-electron.0"
+      },
+      "error": null,
+      "duration": 1.5999999046325684
+    },
+    "performanceMetrics": {
+      "name": "Performance Metrics",
+      "api": "systemAPI",
+      "method": "getPerformanceMetrics",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true,
+        "memory": {
+          "rss": 141918208,
+          "heapTotal": 28221440,
+          "heapUsed": 14217516,
+          "external": 3034265,
+          "arrayBuffers": 0
+        },
+        "cpu": {
+          "user": 828000,
+          "system": 390000
+        },
+        "uptime": 2.6411449
+      },
+      "error": null,
+      "duration": 0.8000001907348633
+    },
+    "windowIsMaximized": {
+      "name": "Window Is Maximized",
+      "api": "windowAPI",
+      "method": "isMaximized",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true
+      },
+      "error": null,
+      "duration": 0.5999999046325684
+    },
+    "windowToggleDevTools": {
+      "name": "Window Toggle DevTools",
+      "api": "windowAPI",
+      "method": "toggleDevTools",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true
+      },
+      "error": null,
+      "duration": 5.300000190734863
+    },
+    "settingsGet": {
+      "name": "Settings Get",
+      "api": "settingsAPI",
+      "method": "get",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true
+      },
+      "error": null,
+      "duration": 3.200000047683716
+    },
+    "voiceBridgeInitialize": {
+      "name": "Voice Bridge Initialize",
+      "api": "voiceBridgeAPI",
+      "method": "initialize",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true
+      },
+      "error": null,
+      "duration": 0.7000000476837158
+    },
+    "voiceInitialize": {
+      "name": "Voice API Initialize",
+      "api": "voiceAPI",
+      "method": "initialize",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true,
+        "bridge": {
+          "success": true
+        },
+        "cartesia": {
+          "success": true,
+          "status": {
+            "initialized": true,
+            "listening": false,
+            "stt": {
+              "connected": true,
+              "connecting": false
+            },
+            "tts": {
+              "connected": true,
+              "connecting": false
+            },
+            "currentSpeechContextId": null
+          }
+        }
+      },
+      "error": null,
+      "duration": 1.1000001430511475
+    },
+    "wakeWordStatus": {
+      "name": "Wake Word Status",
+      "api": "wakeWordAPI",
+      "method": "checkWakeWordStatus",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": false,
+        "isInitialized": false,
+        "initialized": false,
+        "error": "Porcupine service not initialized"
+      },
+      "error": null,
+      "duration": 0.5
+    },
+    "debuggerSaveErrors": {
+      "name": "Debugger Save Errors",
+      "api": "debuggerAPI",
+      "method": "saveErrors",
+      "exists": true,
+      "functional": true,
+      "response": {
+        "success": true,
+        "path": "C:\\Users\\lazar\\Downloads\\Everything AI\\Github\\JARVIS-SOURCE\\debug\\CONSOLE-ERROR-LIVE-DEBUGGER\\captured-errors.json"
+      },
+      "error": null,
+      "duration": 1.7999999523162842
+    }
+  },
+  "events": {
+    "voiceSttComplete": {
+      "name": "Voice STT Complete",
+      "api": "voiceAPI",
+      "event": "voice:stt:complete",
+      "canRegister": true,
+      "error": null
+    },
+    "voiceAiSpeaking": {
+      "name": "Voice AI Speaking",
+      "api": "voiceAPI",
+      "event": "voice:ai:speaking",
+      "canRegister": true,
+      "error": null
+    },
+    "voiceTtsAudio": {
+      "name": "Voice TTS Audio",
+      "api": "voiceAPI",
+      "event": "voice:tts:audio",
+      "canRegister": true,
+      "error": null
+    },
+    "voiceOllamaResponse": {
+      "name": "Voice Ollama Response",
+      "api": "voiceAPI",
+      "event": "voice:ollama:response",
+      "canRegister": true,
+      "error": null
+    },
+    "voiceTtsGenerating": {
+      "name": "Voice TTS Generating",
+      "api": "voiceAPI",
+      "event": "voice:tts:generating",
+      "canRegister": true,
+      "error": null
+    },
+    "voiceTtsDone": {
+      "name": "Voice TTS Done",
+      "api": "voiceAPI",
+      "event": "voice:tts:done",
+      "canRegister": true,
+      "error": null
+    },
+    "wakeWordDetected": {
+      "name": "Wake Word Detected",
+      "api": "wakeWordAPI",
+      "event": "wake-word:detected",
+      "canRegister": true,
+      "error": null
+    },
+    "wakeWordActivated": {
+      "name": "Wake Word Activated",
+      "api": "wakeWordAPI",
+      "event": "wake-word:activated",
+      "canRegister": true,
+      "error": null
+    }
+  },
+  "overall": {
+    "tested": 9,
+    "passed": 9,
+    "failed": 0,
+    "warnings": 0
+  }
+}

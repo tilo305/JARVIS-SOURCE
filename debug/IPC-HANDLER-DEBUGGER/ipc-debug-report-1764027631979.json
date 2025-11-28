@@ -1,0 +1,162 @@
+{
+  "timestamp": "2025-11-24T23:40:31.978Z",
+  "summary": {
+    "totalChannels": 86,
+    "registeredHandlers": 86,
+    "duplicates": 0,
+    "twoPhaseHandlers": 12,
+    "singlePhaseHandlers": 0,
+    "errorHandlingIssues": 0,
+    "cloneIssues": 0,
+    "securityIssues": 6
+  },
+  "details": {
+    "registration": {
+      "totalChannels": 86,
+      "registeredHandlers": 86,
+      "duplicates": 0,
+      "channels": [
+        "blender:check-available",
+        "blender:process-hologram",
+        "blender:get-status",
+        "blender:cancel",
+        "cartesia:connect",
+        "cartesia:disconnect",
+        "cartesia:stt:start",
+        "cartesia:stt:stop",
+        "cartesia:send-audio",
+        "cartesia:tts:speak",
+        "cartesia:tts:cancel",
+        "cartesia:get-status",
+        "cartesia:get-stats",
+        "config:get-safe",
+        "config:check-service",
+        "config:list-configured",
+        "docker-desktop:check-available",
+        "docker-desktop:list-containers",
+        "docker-desktop:create-mcp-server",
+        "google-home:initialize",
+        "google-home:get-auth-url",
+        "google-home:handle-auth-callback",
+        "google-home:list-devices",
+        "google-home:execute-command",
+        "mcp:initialize",
+        "mcp:list-servers",
+        "mcp:connect-server",
+        "mcp:disconnect-server",
+        "mcp:call-tool",
+        "mcp:list-tools",
+        "mcp:list-resources",
+        "mcp:get-resource",
+        "mcp:get-status",
+        "ollama:chat",
+        "ollama:list-models",
+        "ollama:switch-model",
+        "ollama:get-history",
+        "ollama:clear-history",
+        "ollama:get-metrics",
+        "porcupine:initialize",
+        "porcupine:start",
+        "porcupine:stop",
+        "porcupine:process-audio",
+        "porcupine:get-status",
+        "memory:init-session",
+        "memory:end-session",
+        "memory:get-session",
+        "memory:set-session",
+        "memory:list-sessions",
+        "memory:delete-session",
+        "memory:chat",
+        "memory:get-history",
+        "memory:search",
+        "memory:add-message",
+        "memory:set-rag",
+        "memory:get-context",
+        "memory:check-health",
+        "memory:get-metrics",
+        "memory:get-status",
+        "system-control:execute",
+        "system-control:isSystemCommand",
+        "window:isMaximized",
+        "window:toggleDevTools",
+        "system:info",
+        "performance:metrics",
+        "system:load-wav-file",
+        "window:minimize",
+        "window:maximize",
+        "window:close",
+        "vad:enable",
+        "vad:disable",
+        "vad:get-status",
+        "vad:set-threshold",
+        "vad:set-silence-duration",
+        "vision:analyze-image",
+        "vision:analyze-base64",
+        "vision:capture-screen",
+        "vision:capture-active-window",
+        "vision:list-models",
+        "vision:switch-model",
+        "voice-bridge:initialize",
+        "voice-bridge:start-listening",
+        "voice-bridge:stop-listening",
+        "voice-bridge:process-text",
+        "voice-bridge:interrupt",
+        "voice-bridge:generate-wake-word-greeting"
+      ],
+      "twoPhaseHandlers": 12,
+      "singlePhaseHandlers": 0
+    },
+    "functionality": [],
+    "errors": {
+      "withWrapIPCHandler": [
+        "blender-ipc-handlers.js",
+        "cartesia-ipc-handlers.js",
+        "docker-desktop-ipc-handlers.js",
+        "google-home-ipc-handlers.js",
+        "mcp-ipc-handlers.js",
+        "ollama-ipc-handlers.js",
+        "porcupine-ipc-handlers.js",
+        "vad-ipc-handlers.js",
+        "vision-ipc-handlers.js",
+        "voice-bridge-ipc-handlers.js"
+      ],
+      "withTryCatch": [
+        "supabase-ipc-handlers.js",
+        "system-control-ipc-handlers.js",
+        "system-ipc-handlers.js"
+      ],
+      "withServiceCheck": [],
+      "missingErrorHandling": [],
+      "cloneIssues": []
+    },
+    "performance": [],
+    "security": [
+      {
+        "file": "blender-ipc-handlers.js",
+        "issue": "Potential path traversal vulnerability"
+      },
+      {
+        "file": "docker-desktop-ipc-handlers.js",
+        "issue": "Potential path traversal vulnerability"
+      },
+      {
+        "file": "supabase-ipc-handlers.js",
+        "issue": "Potential path traversal vulnerability"
+      },
+      {
+        "file": "system-ipc-handlers.js",
+        "issue": "Potential SQL injection vulnerability"
+      },
+      {
+        "file": "vad-ipc-handlers.js",
+        "issue": "Potential SQL injection vulnerability"
+      },
+      {
+        "file": "vision-ipc-handlers.js",
+        "issue": "Potential path traversal vulnerability"
+      }
+    ],
+    "duplicates": [],
+    "missing": []
+  }
+}

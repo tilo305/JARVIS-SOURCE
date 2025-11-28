@@ -1,0 +1,30 @@
+{
+  "type": "verification",
+  "ollamaAPI": {
+    "status": "passed",
+    "details": {
+      "available": true,
+      "hasChat": true,
+      "hasCheckHealth": true,
+      "hasOn": true
+    }
+  },
+  "analyzerChecks": {
+    "status": "passed",
+    "details": {
+      "analyzerAvailable": true,
+      "checkResult": true
+    }
+  },
+  "serviceInitDebugger": {
+    "status": "passed",
+    "details": {
+      "available": true,
+      "hasInit": true,
+      "hasRunDiagnostics": true,
+      "hasSaveReport": true
+    }
+  },
+  "allPassed": true,
+  "timestamp": "2025-11-27T04:50:23.527Z"
+}

@@ -1,0 +1,542 @@
+# JARVIS-SOURCE Project Rules
+
+## 🎯 CRITICAL: File Location & Save Enforcement
+
+### ⚠️ MANDATORY RULE: All Files Must Be Saved to Correct Locations IMMEDIATELY
+
+**When updating or creating ANY file:**
+1. ✅ **Verify the correct location** using the "📁 Project Structure & File Location Rules" section below
+2. ✅ **Save the file to the correct location** immediately
+3. ✅ **Follow the naming convention** for that file type
+4. ✅ **Check the Quick Reference table** if unsure where to save
+
+**File location is ENFORCED - do not save files to incorrect locations.**
+**Every file has a designated folder - find it in the structure guide below.**
+
+---
+
+## ⚠️ CRITICAL: Fixed Issues - DO NOT REVERT
+
+### 🚨 Most Critical Fixes
+
+1. **VAD IPC Handler Function Name** - `src/main.js:656`
+   - Uses `setupVADHandlers()` NOT `setupVADIPC()`
+   - Function signature: `setupVADHandlers(null)` for Phase 1
+   - This was causing "vadModule.setupVADIPC is not a function" errors
+
+2. **System Control IPC Handler** - `ipc/system-control-ipc-handlers.js`
+   - Handler `system-control:isSystemCommand` MUST be registered
+   - Uses two-phase initialization pattern
+   - Enhanced logging must remain
+
+3. **Wake Word API Safety Checks** - `preload.cjs` and `src/preload.js`
+   - MUST have safety checks before calling `sendAudioToWakeWord`
+   - MUST have safety checks before calling `checkWakeWordStatus`
+   - Prevents "Cannot read properties of undefined" errors
+
+4. **Preload Event Mappings** - `preload.cjs` (lines 190-298)
+   - Voice events MUST be mapped:
+     - `voice:ollama:response` → `ollama:response`
+     - `voice:tts:generating` → `voice-bridge:response`
+     - `voice:tts:done` → `voice-bridge:response`
+   - Event filtering logic for TTS events is critical
+
+5. **Audio Settings Validation** - `utils/settings-defaults.js`
+   - Prevents 233x AGC amplification bug
+   - Audio settings validation is CRITICAL
+   - VAD settings validation is CRITICAL
+   - Settings defaults must be properly merged (no duplicates)
+
+6. **Two-Phase IPC Handler Pattern** - All IPC handlers
+   - All IPC handlers MUST use two-phase initialization
+   - Phase 1: Register handlers early with null services
+   - Phase 2: Inject services when ready
+   - Prevents "No handler registered" errors
+
+7. **Renderer.js Timeout Management** - `public/renderer.js`
+   - Enhanced timeout management at 5 critical locations
+   - Processing timeout warnings changed to console.info (not errors)
+   - Context-aware checks before logging warnings
+
+8. **Debugger Method Names** - `debug/DEBUGGER-VERIFIER-100-PERCENT/debugger-verifier-live.js`
+   - Console Error Debugger: Uses `init`, `getErrors`, `generateReport` (NOT `captureErrors`, `analyzeErrors`)
+   - Enhanced Analyzer: Uses `run`, `getReport`, `getErrors`, `getWarnings` (NOT `analyze`)
+   - Error Fixer: Uses `execute`, `getReport` (NOT `fixErrors`, `getFixReport`)
+   - VAD Debugger: Uses `showStats`, `startMonitoring`, `stopMonitoring` (NOT `getMetrics`)
+
+9. **Video Resource Path** - `public/index.html`
+   - Video path: `Ironman_web_optimized.mp4` (NOT `assets/videos/Ironman_web_optimized.mp4`)
+   - File is located directly in `public/` directory
+
+10. **Main.js Protection** - `src/main.js`
+    - ⚠️ DO NOT edit `src/main.js` directly unless absolutely necessary
+    - If editing, create backup first
+    - Run `npm run validate-main` after changes
+    - See `docs/CONTRIBUTING.md` for proper IPC handler addition method
+
+---
+
+## 📋 Code Standards
+
+### Async/Await
+- Always use `async/await`, never callbacks
+- Handle errors with try-catch blocks
+- Never leave unhandled promises
+
+### Error Handling
+- All functions must have error handling
+- Use try-catch blocks for async operations
+- Log errors appropriately (console.error for errors, console.info for warnings)
+- Return proper error responses from IPC handlers
+
+### IPC Handlers
+- MUST use two-phase initialization pattern
+- MUST use `wrapIPCHandler` utility for error handling
+- MUST return proper error responses (not throw)
+- MUST be registered early in Phase 1, services injected in Phase 2
+
+### Settings Management
+- All settings changes must update TWO files:
+  1. `utils/settings-defaults.js` (default values)
+  2. `docs/settings.json.example` (example configuration)
+- Settings must be validated (see audio/VAD settings validation)
+- No duplicate keys in merged settings
+
+### Debugger Tools
+- All debuggers go in `public/debuggers/` directory
+- Must follow naming convention: `*-debugger.js`
+- Must be added to `public/index.html` script section
+- Must be documented in `debug/[ISSUE-NAME]/FIXES-APPLIED.md`
+
+### Documentation
+- Every fix MUST be documented in `debug/[ISSUE-NAME]/FIXES-APPLIED.md`
+- Include: Issue description, files changed, verification steps
+- Update `debug/QUICK-REFERENCE-FIXES.md` for major fixes
+
+---
+
+## 🚫 DO NOT
+
+### Critical Restrictions
+
+1. **NEVER delete files from `SOURCE CODE/` folder**
+   - This folder is PROTECTED
+   - See `SOURCE CODE/README.md` for details
+
+2. **NEVER remove error handling from existing functions**
+   - Safety checks in preload.cjs are critical
+   - Timeout management in renderer.js must remain
+   - Error suppression for expected errors is intentional
+
+3. **NEVER change the two-phase IPC handler initialization pattern**
+   - All handlers must follow this pattern
+   - Changing to single-phase causes errors
+
+4. **NEVER modify settings validation without updating both files**
+   - Must update `utils/settings-defaults.js`
+   - Must update `docs/settings.json.example`
+
+5. **NEVER remove safety checks from preload.cjs**
+   - Wake word API safety checks are critical
+   - Event mapping logic must remain
+
+6. **NEVER skip documentation for fixes**
+   - Every fix must have `FIXES-APPLIED.md`
+   - Must include verification steps
+
+7. **NEVER edit `src/main.js` directly for IPC handlers**
+   - Use handler modules in `ipc/` directory
+   - Register via `ipc/index.js`
+   - See `docs/CONTRIBUTING.md` for proper method
+
+8. **NEVER change debugger method names without updating verifier**
+   - Update `debugger-verifier-live.js` when changing methods
+   - Update `utils/settings-defaults.js` debuggerMethods config
+
+9. **NEVER remove timeout management**
+   - Processing timeout warnings are intentional
+   - Timeout reset logic is critical
+
+10. **NEVER change video resource path**
+    - Path must remain `Ironman_web_optimized.mp4`
+    - File location is in `public/` directory
+
+---
+
+## 📁 Project Structure & File Location Rules
+
+### ⚠️ CRITICAL: File Location Enforcement
+**ALL FILES MUST BE SAVED TO THEIR CORRECT LOCATIONS IMMEDIATELY.**
+When updating or creating any file, verify and use the correct location from this guide.
+
+---
+
+### 🎯 Root Level Files (Project Root - `/`)
+
+**Configuration Files:**
+- `.cursorrules` → Root (`/`) - This file
+- `.env` → Root (`/`) - Environment variables
+- `.env.example` → Root (`/`) - Environment template
+- `.gitignore`, `.gitattributes`, `.npmrc` → Root (`/`)
+- `package.json`, `package-lock.json` → Root (`/`)
+- `eslint.config.js`, `jest.config.js` → Root (`/`)
+
+**Documentation Files:**
+- `README.md` → Root (`/`) - Main project documentation
+- `FIXES.md` → Root (`/`) - Fixed issues log (per CURSOR RULES.md Solution 7)
+- `CHANGELOG.md` → Root (`/`) - Version history (optional)
+- `LICENSE` → Root (`/`) - License file
+
+**Electron Entry Points:**
+- `preload.cjs` → Root (`/`) - Preload script (CJS format)
+- `preload.js` → Root (`/`) - Preload script (ESM format)
+
+---
+
+### 📂 Source Code Folders
+
+**`src/` - Main Application Source:**
+```
+src/
+├── main.js              # ⚠️ CRITICAL - rarely edit directly
+├── main-minimal.js      # Minimal test version
+├── preload.cjs          # Preload script (duplicate/backup)
+├── preload.js           # Preload script (ESM)
+├── preload.d.ts         # TypeScript definitions
+└── services/            # Service initialization (if needed)
+```
+**Rules:** ⚠️ DO NOT edit `src/main.js` directly - use IPC handler modules in `ipc/` instead
+
+---
+
+### 🔌 IPC Handlers (`ipc/`)
+
+**ALL IPC handlers MUST go in `ipc/` directory:**
+```
+ipc/
+├── index.js                    # Main IPC registry
+├── ipc-utils.js                # IPC utility functions
+├── settings-ipc-handlers.js    # Settings management
+├── ollama-ipc-handlers.js      # Ollama AI service
+├── cartesia-ipc-handlers.js    # Voice services (STT/TTS)
+├── vad-ipc-handlers.js         # Voice Activity Detection
+├── system-control-ipc-handlers.js  # System control
+├── vision-ipc-handlers.js      # Vision/image processing
+├── voice-bridge-ipc-handlers.js    # Voice bridge
+├── porcupine-ipc-handlers.js   # Wake word detection
+├── supabase-ipc-handlers.js    # Database/memory
+├── google-home-ipc-handlers.js # Google Home integration
+├── mcp-ipc-handlers.js         # MCP servers
+├── docker-desktop-ipc-handlers.js  # Docker Desktop
+├── blender-ipc-handlers.js     # Blender integration
+└── config-ipc-handlers.js      # Configuration
+```
+**Naming Convention:** `*-ipc-handlers.js` (e.g., `my-feature-ipc-handlers.js`)
+
+---
+
+### 🛠️ Services (`services/`)
+
+**Core Service Implementations - organized by category:**
+```
+services/
+├── ai/                  # AI services (ollama-service.js, agentic-framework.js)
+├── cartesia/            # Voice services (STT/TTS)
+├── memory/              # Memory services (Supabase, RAG)
+├── system-control/      # System control services
+├── google-home/         # Google Home integration
+├── hardware/            # Hardware services (Porcupine, Screen Capture)
+└── mcp/                 # MCP server management
+```
+
+---
+
+### 🎨 Frontend/Renderer (`public/`)
+
+**Renderer Process Files (UI):**
+```
+public/
+├── index.html           # Main HTML file
+├── renderer.js          # Renderer process JavaScript
+├── styles.css           # Stylesheet
+├── Ironman_web_optimized.mp4  # Video asset (path: Ironman_web_optimized.mp4)
+├── debuggers/           # Debugger tools (*-debugger.js)
+├── js/                  # Additional JavaScript files
+├── utils/               # Frontend utilities
+├── audio-capture-processor.js   # Audio capture
+└── audio-playback-processor.js  # Audio playback
+```
+
+---
+
+### 📚 Documentation (`docs/`)
+
+**All project documentation:**
+```
+docs/
+├── README.md                    # Documentation index
+├── CONTRIBUTING.md              # How to contribute
+├── settings.json.example        # Settings template
+├── implementation/              # Implementation guides
+├── integrations/                # Integration documentation
+├── verification/                # Setup and verification docs (moved from root)
+├── examples/                    # Code examples
+└── screenshots/                 # Documentation screenshots (moved from root)
+```
+**Rules:**
+- ✅ Verification docs → `docs/verification/`
+- ✅ Screenshots → `docs/screenshots/`
+- ✅ Implementation guides → `docs/implementation/`
+
+---
+
+### 🐛 Debug & Fixes (`debug/`)
+
+**Debugging Tools and Fix Documentation:**
+```
+debug/
+├── [ISSUE-NAME]/                # Issue-specific folders
+│   ├── FIXES-APPLIED.md         # Fix documentation
+│   ├── *-FIX-100-PERCENT.md     # Complete fix documentation
+│   └── ...
+├── QUICK-REFERENCE-FIXES.md     # Quick access to all fixes
+└── ...
+```
+**Naming Convention:**
+- Fix docs: `FIXES-APPLIED.md` or `*-FIX-100-PERCENT.md`
+- Issue folders: `[ISSUE-NAME]/` (e.g., `AUDIO-FIX/`, `IPC-FIX/`)
+
+---
+
+### 🔒 Protected Content (`SOURCE CODE/`)
+
+**⚠️ PROTECTED - Source Code Documentation:**
+```
+SOURCE CODE/
+├── README.md                    # Protection rules
+├── audio-source-code.md
+├── backend-source-code.md
+├── cartesia-source-code.md
+├── electron-source-code.md
+├── frontend-source-code.md
+├── mcp-source-code.md
+├── nodejs-source-code.md
+├── ollama-source-code.md
+├── supabase-source-code.md
+├── system-prompts.md
+├── ui-source-code.md
+├── vad-source-code.md
+├── wake-word-source-code.md
+└── ... (all kebab-case naming)
+```
+**⚠️ CRITICAL RULES:**
+- ❌ **NEVER DELETE** files from this folder
+- ✅ Files can be **updated** and **modified**
+- ✅ New files can be **added**
+- **File Naming:** All files use **kebab-case** (e.g., `pc-control-stack.md`)
+
+---
+
+### 🧪 Testing (`tests/`)
+
+**Test Files:**
+```
+tests/
+├── assets/              # Test audio files and assets
+└── *.test.js           # Test files
+```
+
+---
+
+### 🛠️ Utilities & Scripts
+
+**`utils/` - Utility Functions:**
+```
+utils/
+├── settings-defaults.js     # Settings defaults and validation
+├── error-logger.js          # Error logging utility
+├── audio/                   # Audio processing utilities
+└── ...                      # Other utilities
+```
+
+**`scripts/` - Build and Verification Scripts:**
+```
+scripts/
+├── verify-all-fixes.js              # Verify all fixes
+├── validate-main.js                 # Validate main.js
+├── restore-main.js                  # Restore main.js from backup
+├── verify-all-ipcs.js               # Verify IPC handlers
+├── organize-source-code-files.js    # Organize SOURCE CODE files
+└── ...                              # Other scripts
+```
+
+---
+
+### 🔗 Integrations
+
+**`integrations/` - Integration Services:**
+```
+integrations/
+├── blender-service.js
+└── docker-desktop-service.js
+```
+
+**`mcp-servers/` - MCP Server Implementations:**
+```
+mcp-servers/
+├── README.md
+├── docker-desktop/
+├── gmail/
+└── yahoo-fantasy/
+```
+
+---
+
+### 💾 Backup & Storage
+
+**`backups/` - Backup Directory (from CURSOR RULES.md Solution 10):**
+```
+backups/
+└── YYYYMMDD_HHMMSS/      # Timestamped backup folders
+    └── src/              # Backed up source files
+```
+**Format:** `backups/YYYYMMDD_HHMMSS/`
+
+---
+
+### 📝 Logs
+
+**`logs/` - Application Logs:**
+```
+logs/
+└── app.log                # Application log file
+```
+
+---
+
+### 📋 Quick Reference: Where to Save What
+
+| File Type | Location | Notes |
+|-----------|----------|-------|
+| **Project Rules** | `/.cursorrules` | Root level |
+| **Fixed Issues Log** | `/FIXES.md` | Root level |
+| **IPC Handlers** | `ipc/*-ipc-handlers.js` | Must follow naming convention |
+| **Services** | `services/[category]/` | Organized by category |
+| **Frontend UI** | `public/` | Renderer process files |
+| **Documentation** | `docs/[category]/` | Organized by category |
+| **Debug/Fix Docs** | `debug/[ISSUE-NAME]/` | One folder per issue |
+| **Source Docs** | `SOURCE CODE/` | ⚠️ PROTECTED - never delete |
+| **Tests** | `tests/` | Test files and assets |
+| **Scripts** | `scripts/` | Build/verification scripts |
+| **Utilities** | `utils/` | Helper functions |
+| **Backups** | `backups/YYYYMMDD_HHMMSS/` | Timestamped folders |
+| **Logs** | `logs/` | Application logs |
+| **Config** | `/` (root) | `.env`, `.cursorrules`, etc. |
+| **Debuggers** | `public/debuggers/` | Must be `*-debugger.js` |
+
+---
+
+### ✅ File Location Verification Checklist
+
+**BEFORE saving any file, verify:**
+1. ✅ Is this the correct folder for this file type?
+2. ✅ Does the filename follow the naming convention?
+3. ✅ Is this file type allowed in this location?
+4. ✅ For `SOURCE CODE/` files - am I updating (not deleting)?
+
+**File-Specific Save Rules:**
+- **`.cursorrules`** → Save in root (`/`)
+- **`FIXES.md`** → Save in root (`/`)
+- **IPC handlers** → Save in `ipc/` with `*-ipc-handlers.js` naming
+- **Debug docs** → Save in `debug/[ISSUE-NAME]/`
+- **Documentation** → Save in `docs/[category]/`
+- **SOURCE CODE docs** → Save in `SOURCE CODE/` (never delete, kebab-case naming)
+
+---
+
+### File Naming Conventions
+
+- IPC handlers: `*-ipc-handlers.js`
+- Debuggers: `*-debugger.js`
+- Fix docs: `FIXES-APPLIED.md` or `*-FIX-100-PERCENT.md`
+- Settings: `settings-defaults.js`, `settings.json.example`
+- SOURCE CODE docs: `*-source-code.md` or kebab-case (e.g., `pc-control-stack.md`)
+
+---
+
+## ✅ Verification Checklist
+
+### After Every Fix:
+
+1. ✅ Save file immediately (Ctrl+S / Cmd+S)
+2. ✅ Run `node scripts/verify-all-fixes.js`
+3. ✅ Check git status: `git status`
+4. ✅ Verify fix is documented in appropriate `debug/` folder
+5. ✅ Update `debug/QUICK-REFERENCE-FIXES.md` if major fix
+6. ✅ Commit with descriptive message: `git commit -m "Fix: [description]"`
+7. ✅ Test the fix manually
+8. ✅ Check console for any new errors
+
+---
+
+## 🔧 Common Patterns
+
+### Adding IPC Handlers
+```javascript
+// 1. Create handler in ipc/my-feature-ipc-handlers.js
+export function setupMyFeatureHandlers(ipcMain, { service, window }) {
+  // Phase 1: Register early, service may be null
+  ipcMain.handle('my-feature:action', wrapIPCHandler(async (event, data) => {
+    if (!service) {
+      return { success: false, error: 'Service not initialized' };
+    }
+    // Handler logic
+  }));
+}
+
+// 2. Register in ipc/index.js Phase 1
+setupMyFeatureHandlers(null, { service: null, window: null });
+
+// 3. Services auto-injected in Phase 2
+```
+
+### Adding Safety Checks
+```javascript
+// Always check API availability before use
+if (!window.wakeWordAPI?.sendAudioToWakeWord) {
+  console.warn('Wake word API not available');
+  return;
+}
+await window.wakeWordAPI.sendAudioToWakeWord(audioData);
+```
+
+### Error Handling Pattern
+```javascript
+try {
+  const result = await someAsyncOperation();
+  return { success: true, data: result };
+} catch (error) {
+  console.error('Operation failed:', error);
+  return { success: false, error: error.message };
+}
+```
+
+---
+
+## 📚 Key Documentation Files
+
+- `SOURCE CODE/CURSOR RULES.md` - This rules file (reference)
+- `debug/QUICK-REFERENCE-FIXES.md` - Quick access to all fixes
+- `docs/CONTRIBUTING.md` - How to contribute properly
+- `debug/COMPLETE-DEBUGGER-FIXES-FINAL-SUMMARY.md` - Debugger fixes
+- `docs/SETTINGS_JSON_FIXES_APPLIED.md` - Settings fixes
+- `debug/ALL-ISSUES-COMPREHENSIVE-FIX-SUMMARY.md` - All issues fixed
+
+---
+
+**Last Updated:** 2025-11-27  
+**Status:** Active - Enforced  
+**Based on:** CURSOR RULES.md + Project-specific fixes + Complete File Location Guide
+
+**File Location Guide:** All file locations are now documented in this file. When creating or updating any file, verify its correct location using the "📁 Project Structure & File Location Rules" section above.
+

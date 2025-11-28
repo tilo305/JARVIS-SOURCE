@@ -1,0 +1,110 @@
+{
+  "timestamp": "2025-11-24T01:21:33.808Z",
+  "tests": [
+    {
+      "name": "Empty Error Objects",
+      "status": "FAILED",
+      "issues": [
+        {
+          "count": 34,
+          "pattern": "TTS error: {} or Error speaking sentence: {}",
+          "severity": "ERROR",
+          "message": "Found 34 TTS errors with empty error objects",
+          "fix": "Improve error logging to serialize error objects properly",
+          "examples": [
+            "[2025-11-23T23:53:52.455Z] [ERROR] [VoiceBridge] TTS error: {}",
+            "[2025-11-23T23:53:52.472Z] [ERROR] [VoiceBridge] TTS error: {}",
+            "[2025-11-23T23:54:10.421Z] [ERROR] [VoiceBridge] TTS error: {}",
+            "[2025-11-23T23:54:10.423Z] [ERROR] [VoiceBridge] TTS error: {}",
+            "[2025-11-23T23:54:13.174Z] [ERROR] [VoiceBridge] TTS error: {}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VoiceBridge Error Logging",
+      "status": "PASSED",
+      "checks": [
+        {
+          "status": "SUCCESS",
+          "message": "TTS error logging - Error properly serialized"
+        },
+        {
+          "status": "SUCCESS",
+          "message": "Error speaking sentence logging - Error properly serialized"
+        }
+      ]
+    },
+    {
+      "name": "Cartesia TTS Error Handling",
+      "status": "FAILED",
+      "checks": [
+        {
+          "file": "tts-websocket.js",
+          "status": "SUCCESS",
+          "message": "Error properly formatted before emission"
+        },
+        {
+          "file": "bidirectional-client.js",
+          "status": "ERROR",
+          "message": "Error emitted without proper formatting",
+          "fix": "Format error before emitting: error.message || error.toString() || error"
+        }
+      ]
+    },
+    {
+      "name": "Error Serialization",
+      "status": "FAILED",
+      "checks": [
+        {
+          "file": "voice-bridge-service.js",
+          "catchBlock": 1,
+          "status": "ERROR",
+          "message": "Error logged without serialization",
+          "fix": "Add error.message || error.toString() || error to log statement",
+          "example": "catch (error) {\n            log.error('[VoiceBridge] Error speaking error message:', error);\n          }"
+        },
+        {
+          "file": "voice-bridge-service.js",
+          "catchBlock": 2,
+          "status": "ERROR",
+          "message": "Error logged without serialization",
+          "fix": "Add error.message || error.toString() || error to log statement",
+          "example": "catch (error) {\n              log.error('[VoiceBridge] Error speaking sentence:', error);\n            }"
+        },
+        {
+          "file": "voice-bridge-service.js",
+          "catchBlock": 7,
+          "status": "ERROR",
+          "message": "Error logged without serialization",
+          "fix": "Add error.message || error.toString() || error to log statement",
+          "example": "catch (error) {\n      log.error('[VoiceBridge] Failed to generate wake word greeting:', error);\n      // Don't throw - greeting failure shouldn't block wake word activation\n    }"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "fixes": [
+    {
+      "file": "services/ai/voice-bridge-service.js",
+      "issue": "Empty error objects in logs",
+      "fix": "Improve error serialization in log.error calls",
+      "code": "// BEFORE:\nlog.error('[VoiceBridge] TTS error:', error);\n\n// AFTER:\nlog.error('[VoiceBridge] TTS error:', {\n  message: error?.message || error?.toString() || 'Unknown error',\n  stack: error?.stack,\n  error: error\n});",
+      "lines": [
+        190,
+        262
+      ]
+    },
+    {
+      "file": "services/ai/voice-bridge-service.js",
+      "issue": "Error emitted without proper formatting",
+      "fix": "Format error before emitting",
+      "code": "// BEFORE:\nthis.emit('voice:error', { source: 'tts', error: error.message || error });\n\n// AFTER:\nthis.emit('voice:error', { \n  source: 'tts', \n  error: error?.message || error?.toString() || 'Unknown TTS error',\n  details: error\n});",
+      "lines": [
+        191
+      ]
+    }
+  ],
+  "recommendations": []
+}
